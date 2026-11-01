@@ -10,28 +10,17 @@
   const games = [
     {
       title: 'AGENTOS',
-      genre: 'Third-person arena shooter',
-      status: 'Coming soon',
-      blurb: 'Ricochet lasers, dashes, rappels and shields — 1V1 to 3V3 duels and three modes: ORB RUSH, RAMBALL, BREACH.',
-      // No store page yet, so the card is not a link. The key art is the game's splash with no
-      // lettering on it (Content/Data/UI/SplashZeroText1920x1080.png in the game's repo), as WRIGGZ's
-      // has none - resized to 1200 x 675 WebP.
+      genre: 'Robot arena shooter',
+      status: 'Out now',
+      blurb: 'Ricochet lasers, dashes, rappels and shields — 1V1 to 3V3 duels and three modes: ORB RUSH, RAMBALL, BREACH. Free on the Epic Games Store.',
+      // Live on the Epic Games Store since 2026-10-30: the card goes straight to the store page.
+      // `external` opens it in a new tab. The key art is the game's splash with no lettering on it
+      // (Content/Data/UI/SplashZeroText1920x1080.png in the game's repo), resized to 1200 x 675 WebP.
+      href: 'https://store.epicgames.com/p/agentos-73f365',
+      external: true,
       art: '/agentos-key-art.webp',
       artFocus: '48% 40%',
       hue: 268
-    },
-    {
-      title: 'WRIGGZ',
-      genre: 'Competitive arena shooter',
-      status: 'Out now',
-      blurb: 'Menu-first matchmaking, dedicated servers, per-queue skill ratings.',
-      // Released 2026-09: the card goes straight to the store page. `external` opens it in a new tab.
-      href: 'https://store.epicgames.com/p/wriggz-c2e9bc',
-      external: true,
-      art: '/wriggz-key-art.webp',
-      // Where the character sits in the art, so a portrait card crops around it rather than the centre.
-      artFocus: '30% 45%',
-      hue: 158
     }
   ];
 </script>
@@ -40,7 +29,7 @@
   <title>GameDevJug — independent game studio</title>
   <meta
     name="description"
-    content="GameDevJug is an independent game studio making WRIGGZ, a fast-paced competitive arena shooter for PC, and AGENTOS, a third-person robot arena shooter coming soon."
+    content="GameDevJug is an independent game studio making AGENTOS, a free robot arena shooter for PC, out now on the Epic Games Store."
   />
 </svelte:head>
 
@@ -334,13 +323,6 @@
     color: rgba(255, 255, 255, .07);
     user-select: none;
   }
-
-  /*
-   * The `.cards` / `.card-*` rules that used to sit here were dead: the game-mode cards they styled
-   * moved to /games-wriggz in the studio rework, and only the CSS stayed behind. Svelte was reporting
-   * eight unused selectors on every build — deleted rather than silenced, since the live copy lives in
-   * the game page's own stylesheet.
-   */
 
   /* ---------- about ---------- */
   .about-grid {

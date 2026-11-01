@@ -2,9 +2,9 @@
   import { base } from '$app/paths';
   /*
    * ONE set of terms for every GameDevJug game (2026-10-15), as the privacy policy became the same day.
-   * It used to be written around WRIGGZ alone; every obligation is kept, worded so it holds for each game
-   * we publish, and what only some games have is said to apply "in games that offer it". The URL stays
-   * /terms/ - the home page, the WRIGGZ page and the footer link to it.
+   * Every obligation is worded so it holds for each game we publish, and what only some games have is
+   * said to apply "in games that offer it". The URL stays /terms/ - the home page and the footer link
+   * to it.
    */
   const updated = '15 October 2026';
   const previous = '19 September 2026';
@@ -34,8 +34,7 @@
   <div class="addr">
     <strong>Operator:</strong> JASPERO d.o.o., OIB 38473301731, Drniška ulica 9, Osijek, Croatia
     ("we", "us").<br />
-    <strong>Games:</strong> every game published by GameDevJug, currently WRIGGZ and AGENTOS (in
-    development) (together "the Games", each one "a Game").<br />
+    <strong>Games:</strong> every game published by GameDevJug, including AGENTOS (together "the Games", each one "a Game").<br />
     <strong>Studio brand:</strong> GameDevJug.
   </div>
 

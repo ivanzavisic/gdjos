@@ -2,8 +2,8 @@
   import { base } from '$app/paths';
 
   /*
-   * ONE policy for every GameDevJug game (2026-10-15). It used to be written around WRIGGZ alone; the
-   * facts are the same, worded so they hold for each game we publish. Epic's Account Services brand
+   * ONE policy for every GameDevJug game (2026-10-15), its facts worded so they hold for each game we
+   * publish. Epic's Account Services brand
    * settings link to THIS URL, so the route stays /privacy-policy/ - do not move it.
    */
   const updated = '15 October 2026';
