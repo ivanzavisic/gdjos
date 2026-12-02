@@ -3,7 +3,8 @@
 
   /*
    * INKFALL's own policy (Android, Google Play). Separate from /privacy-policy/ (the PC games' policy) because
-   * INKFALL works differently: no accounts and no servers of ours, but it shows ads through Google AdMob.
+   * INKFALL works differently: no accounts and no servers of ours, but it shows ads through Google AdMob and
+   * (from v1.0.2) has online RANKS through Google Play Games leaderboards.
    * The Google Play listing links to THIS URL — keep the route /inkfall/privacy/.
    */
   const updated = '2 December 2026';
@@ -25,8 +26,9 @@
 
   <p class="lead">
     This policy covers <strong>INKFALL</strong>, our physics drawing puzzle game for Android phones,
-    distributed through Google Play. In short: the game has <strong>no accounts</strong>, your progress stays
-    <strong>on your phone</strong>, and the only data that leaves it is what Google needs to show ads.
+    distributed through Google Play. In short: the game has <strong>no accounts of its own</strong>, your progress stays
+    <strong>on your phone</strong>, and the only data that leaves it is what Google needs to show ads and, if
+    you are signed in to Google Play Games, your nickname and score for the online RANKS.
   </p>
 
   <h2>1. Who we are</h2>
@@ -40,8 +42,9 @@
 
   <h2>2. Data that stays on your phone</h2>
   <p>
-    INKFALL saves the following <strong>only on your device</strong>, in the game's private storage. It is
-    never sent to us &mdash; we do not run any servers for INKFALL and cannot see it:
+    INKFALL saves the following on your device, in the game's private storage. It is never sent to us &mdash;
+    we do not run any servers for INKFALL and cannot see it (the only exception is the RANKS score described in
+    section&nbsp;4, which goes to Google Play Games, not to us):
   </p>
   <ul>
     <li>levels unlocked, stars, best ink use and play counts;</li>
@@ -87,12 +90,29 @@
     your phone's settings (Settings &rarr; Google &rarr; Ads, or Settings &rarr; Privacy &rarr; Ads).
   </p>
 
-  <h2>4. Google Play</h2>
+  <h2>4. Google Play and online RANKS (Google Play Games)</h2>
   <p>
     Downloads, updates and crash reports for INKFALL are handled by Google Play under Google's terms. If your
     phone is set to share usage and diagnostics with Google, Google may give us anonymous crash and performance
-    reports. If we add online leaderboards in the future, they will use <strong>Google Play Games</strong>,
-    which receives your score and in-game nickname; we will update this policy before that feature ships.
+    reports.
+  </p>
+  <p>
+    The <strong>RANKS</strong> screen (online leaderboards) uses <strong>Google Play Games</strong>
+    (Google LLC / Google Ireland Ltd). If you are signed in to Google Play Games on your phone, the game signs
+    you in automatically; otherwise RANKS asks you to sign in, and you can simply not do so. When you are
+    signed in, after each solved level the game sends to Google Play Games:
+  </p>
+  <ul>
+    <li>the number of levels you have solved and your total stars;</li>
+    <li>your in-game nickname (preset words only, for example "LuckyPanda42").</li>
+  </ul>
+  <p>
+    Google links this to your Google Play Games player profile. Other players can see your
+    <strong>nickname, rank, levels and stars</strong> in RANKS &mdash; never your Google account name, email or
+    photo. We use this data only to show the leaderboards. Google Play Games processes it under the
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>; you can manage or
+    delete your Play Games profile and its data in the Google Play Games settings on your phone or at
+    <a href="https://myaccount.google.com" rel="noopener">myaccount.google.com</a>.
   </p>
 
   <h2>5. Why we process data, and our legal basis</h2>
@@ -101,6 +121,7 @@
     <tbody>
       <tr><td>Personalised ads (EEA, UK, Switzerland)</td><td>Your consent (Art. 6(1)(a)), which you can withdraw in Settings &rarr; Ad privacy</td></tr>
       <tr><td>Non-personalised ads, ad measurement and fraud prevention</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; funding a free game</td></tr>
+      <tr><td>Online RANKS (leaderboards through Google Play Games)</td><td>Performance of the service you use (Art. 6(1)(b)) &mdash; showing you and others the leaderboards; you can play without signing in</td></tr>
       <tr><td>Responding to your privacy or support requests</td><td>Legal obligation (Art. 6(1)(c)) / legitimate interests</td></tr>
     </tbody>
   </table>
@@ -108,7 +129,7 @@
 
   <h2>6. International transfers</h2>
   <p>
-    Google may process ad data outside the European Economic Area, including in the United States. Such
+    Google may process ad and Play Games data outside the European Economic Area, including in the United States. Such
     transfers are covered by Google's safeguards under GDPR Chapter V (the EU&ndash;US Data Privacy Framework
     and the European Commission's Standard Contractual Clauses).
   </p>
@@ -117,6 +138,8 @@
   <ul>
     <li><strong>Game data on your phone</strong> &mdash; until you reset progress or uninstall the game.</li>
     <li><strong>Ad data</strong> &mdash; kept by Google according to its retention policies.</li>
+    <li><strong>RANKS scores and nickname</strong> &mdash; kept by Google Play Games while your Play Games
+      profile exists, or until you delete it.</li>
     <li><strong>Emails you send us</strong> &mdash; for as long as needed to answer you, and then deleted.</li>
   </ul>
 
@@ -137,8 +160,9 @@
     <li>data portability.</li>
   </ul>
   <p>
-    Because INKFALL has no accounts and we hold no data that identifies you, most requests are handled directly
-    on your phone (reset progress, uninstall, reset your advertising ID) or with Google. You can always email
+    Because INKFALL has no accounts of its own and we hold no data that identifies you, most requests are handled
+    directly on your phone (reset progress, uninstall, reset your advertising ID, delete your Play Games profile)
+    or with Google. You can always email
     <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a> and we will help; we respond within one month.
   </p>
   <p>
@@ -155,13 +179,13 @@
 
   <h2>10. Security</h2>
   <p>
-    Game data stays in the app's private storage on your phone. Data sent by the ads software travels over
-    encrypted connections (HTTPS/TLS).
+    Game data stays in the app's private storage on your phone. Data sent by the ads software and to Google Play
+    Games travels over encrypted connections (HTTPS/TLS).
   </p>
 
   <h2>11. Changes to this policy</h2>
   <p>
-    We will update this policy when INKFALL changes (for example, when leaderboards arrive). The "last updated"
+    We will update this policy when INKFALL changes (for example, when we add a feature). The "last updated"
     date always shows the current version. If a change materially affects you, we will tell you in the game
     before it takes effect.
   </p>
