@@ -30,12 +30,14 @@
     {
       title: 'INKFALL',
       genre: 'Physics drawing puzzle',
-      status: 'Coming soon',
-      blurb: 'Draw · Drop · Deliver. Draw ink lines to guide glowing orbs past saws, lasers, portals and black holes into the cup. 1200 levels across 12 themed seasons.',
+      status: 'Out now',
+      blurb: 'Draw · Drop · Deliver. Draw ink lines to guide glowing orbs past saws, lasers, portals and black holes into the cup. 1200 levels across 12 themed seasons. Free on Google Play.',
       platform: 'android',
       store: 'Android · Google Play',
-      // No store page yet (Google Play listing pending) — not a link. The art is the game's main menu
-      // (logo + live physics demo), cropped square from a 1080 x 2400 emulator screenshot.
+      // Live on Google Play since 2026-12-02: the card goes straight to the store page (new tab). The art
+      // is the game's main menu (logo + live physics demo), cropped square from a 1080 x 2400 emulator screenshot.
+      href: 'https://play.google.com/store/apps/details?id=com.inkfall.game',
+      external: true,
       art: '/inkfall-key-art.webp',
       artFocus: 'center',
       hue: 190
@@ -49,7 +51,7 @@
   <title>GameDevJug — independent game studio</title>
   <meta
     name="description"
-    content="GameDevJug is an independent game studio: AGENTOS, a free robot arena shooter for PC on the Epic Games Store, and INKFALL, a physics drawing puzzle coming to Android on Google Play."
+    content="GameDevJug is an independent game studio: AGENTOS, a free robot arena shooter for PC on the Epic Games Store, and INKFALL, a free physics drawing puzzle for Android on Google Play."
   />
 </svelte:head>
 
