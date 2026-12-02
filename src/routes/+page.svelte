@@ -63,8 +63,8 @@
     <span class="tag">INDEPENDENT GAME STUDIO · CROATIA</span>
     <h1>GameDevJug</h1>
     <p class="hero-copy">
-      We build games for PC and Android: competitive multiplayer on PC, puzzle games on your phone.
-      Small team, and a stubborn preference for games that respect the time you put into them.
+      We make games for PC and mobile. Small team, and a stubborn preference for games that respect
+      the time you put into them.
     </p>
 
     <div class="hero-cta">
@@ -126,14 +126,16 @@
   </div>
 </section>
 
-<!-- ================= ABOUT ================= -->
+<!-- ================= ABOUT =================
+     Generic on purpose (owner): the hero and About never name individual games — the catalogue above
+     does. With many games, a sentence listing them would never stay true. -->
 <section class="section about" id="about">
   <div class="about-grid">
     <div>
       <h2>About the studio</h2>
       <p>
-        GameDevJug is a small independent studio in Croatia. We build competitive multiplayer games
-        for PC (AGENTOS) and puzzle games for Android phones (INKFALL).
+        GameDevJug is a small independent game studio in Croatia. We make games for PC and mobile,
+        built with care and made to respect the time you put into them.
       </p>
       <p class="about-legal">
         GameDevJug is a brand of <strong>JASPERO d.o.o.</strong>, a company registered in
@@ -143,8 +145,7 @@
     <dl class="facts">
       <div><dt>Studio</dt><dd>GameDevJug</dd></div>
       <div><dt>Based in</dt><dd>Croatia</dd></div>
-      <div><dt>PC</dt><dd>AGENTOS · Epic Games Store</dd></div>
-      <div><dt>Android</dt><dd>INKFALL · Google Play</dd></div>
+      <div><dt>Platforms</dt><dd>PC · Android</dd></div>
     </dl>
   </div>
 </section>
