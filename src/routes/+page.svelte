@@ -4,8 +4,11 @@
   /**
    * The studio's catalogue: one entry per game that exists — a showcase that lists games that do not
    * exist is the fastest way to lose a reader's trust. The grid takes more entries without changing
-   * anything but this array, shown in its order (newest game first). An entry with no `href` is not
-   * a link (no store page yet): it shows its status instead of "View game".
+   * anything but this array, shown in its order (released games first, then the newest). An entry with
+   * no `href` is not a link (no store page yet): it shows its status instead of "View game".
+   *
+   * `platform` is 'pc' or 'android' and drives the badge in the card's top-right corner plus the
+   * `store` line, so a PC game and a phone game can never be mistaken for each other.
    */
   const games = [
     {
@@ -13,6 +16,8 @@
       genre: 'Robot arena shooter',
       status: 'Out now',
       blurb: 'Ricochet lasers, dashes, rappels and shields — 1V1 to 3V3 duels and three modes: ORB RUSH, RAMBALL, BREACH. Free on the Epic Games Store.',
+      platform: 'pc',
+      store: 'PC · Epic Games Store',
       // Live on the Epic Games Store since 2026-10-30: the card goes straight to the store page.
       // `external` opens it in a new tab. The key art is the game's splash with no lettering on it
       // (Content/Data/UI/SplashZeroText1920x1080.png in the game's repo), resized to 1200 x 675 WebP.
@@ -21,15 +26,30 @@
       art: '/agentos-key-art.webp',
       artFocus: '48% 40%',
       hue: 268
+    },
+    {
+      title: 'INKFALL',
+      genre: 'Physics drawing puzzle',
+      status: 'Coming soon',
+      blurb: 'Draw · Drop · Deliver. Draw ink lines to guide glowing orbs past saws, lasers, portals and black holes into the cup. 1200 levels across 12 themed seasons.',
+      platform: 'android',
+      store: 'Android · Google Play',
+      // No store page yet (Google Play listing pending) — not a link. The art is the game's main menu
+      // (logo + live physics demo), cropped square from a 1080 x 2400 emulator screenshot.
+      art: '/inkfall-key-art.webp',
+      artFocus: 'center',
+      hue: 190
     }
   ];
+
+  const platformLabel = { pc: 'PC', android: 'ANDROID' };
 </script>
 
 <svelte:head>
   <title>GameDevJug — independent game studio</title>
   <meta
     name="description"
-    content="GameDevJug is an independent game studio making AGENTOS, a free robot arena shooter for PC, out now on the Epic Games Store."
+    content="GameDevJug is an independent game studio: AGENTOS, a free robot arena shooter for PC on the Epic Games Store, and INKFALL, a physics drawing puzzle coming to Android on Google Play."
   />
 </svelte:head>
 
@@ -43,8 +63,8 @@
     <span class="tag">INDEPENDENT GAME STUDIO · CROATIA</span>
     <h1>GameDevJug</h1>
     <p class="hero-copy">
-      We build competitive multiplayer games for PC. Small team, dedicated servers, and a stubborn
-      preference for games that respect the time you put into them.
+      We build games for PC and Android: competitive multiplayer on PC, puzzle games on your phone.
+      Small team, and a stubborn preference for games that respect the time you put into them.
     </p>
 
     <div class="hero-cta">
@@ -82,14 +102,23 @@
           <span class="game-art" aria-hidden="true"><span class="game-mark">{g.title}</span></span>
         {/if}
         <span class="game-status">{g.status}</span>
+        <span class="game-platform" class:android={g.platform === 'android'}>
+          {#if g.platform === 'android'}
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" /><path d="M10.5 18.5h3" /></svg>
+          {:else}
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5" /><path d="M9 20.5h6M12 16.5v4" /></svg>
+          {/if}
+          {platformLabel[g.platform]}
+        </span>
         <span class="game-body">
           <span class="game-title">{g.title}</span>
           <span class="game-genre">{g.genre}</span>
+          <span class="game-store">{g.store}</span>
           <span class="game-blurb">{g.blurb}</span>
           {#if g.href}
             <span class="game-more">View game →</span>
           {:else}
-            <span class="game-more">No store page yet</span>
+            <span class="game-more">Coming to Google Play</span>
           {/if}
         </span>
       </svelte:element>
@@ -104,7 +133,7 @@
       <h2>About the studio</h2>
       <p>
         GameDevJug is a small independent studio in Croatia. We build competitive multiplayer games
-        for PC.
+        for PC (AGENTOS) and puzzle games for Android phones (INKFALL).
       </p>
       <p class="about-legal">
         GameDevJug is a brand of <strong>JASPERO d.o.o.</strong>, a company registered in
@@ -114,8 +143,8 @@
     <dl class="facts">
       <div><dt>Studio</dt><dd>GameDevJug</dd></div>
       <div><dt>Based in</dt><dd>Croatia</dd></div>
-      <div><dt>Engine</dt><dd>Unreal Engine 5.5</dd></div>
-      <div><dt>Platform</dt><dd>PC · Epic Games Store</dd></div>
+      <div><dt>PC</dt><dd>AGENTOS · Epic Games Store</dd></div>
+      <div><dt>Android</dt><dd>INKFALL · Google Play</dd></div>
     </dl>
   </div>
 </section>
@@ -300,6 +329,34 @@
     border-top: 1px solid var(--line);
     background: var(--bg-card);
   }
+  /* Platform badge (top-right): PC in the studio green, Android in cyan, each with its own device icon. */
+  .game-platform {
+    position: absolute;
+    top: .9rem;
+    right: .9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .3rem .65rem;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, .6);
+    border: 1px solid var(--accent-dim);
+    color: var(--accent);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+  }
+  .game-platform.android { border-color: #1fb5d6; color: #4fdcff; }
+  .game-platform svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .game-store { font-size: .85rem; font-weight: 600; color: var(--text); opacity: .85; }
   .game-title { font-size: 1.5rem; font-weight: 700; letter-spacing: -.01em; }
   .game-genre { font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
   .game-blurb { color: var(--muted); font-size: .95rem; line-height: 1.5; }
