@@ -31,6 +31,10 @@
     distributed through the Epic Games Store; playing them online requires an Epic Games account and an
     internet connection.
   </p>
+  <p>
+    <strong>Mobile games have their own policy</strong>, because they work differently (no accounts, ads by
+    Google AdMob): <a href="{base}/inkfall/privacy/">INKFALL Privacy Policy</a>.
+  </p>
 
   <h2>1. Who we are</h2>
   <p>

@@ -1,0 +1,222 @@
+<script>
+  import { base } from '$app/paths';
+
+  /*
+   * INKFALL's own policy (Android, Google Play). Separate from /privacy-policy/ (the PC games' policy) because
+   * INKFALL works differently: no accounts and no servers of ours, but it shows ads through Google AdMob.
+   * The Google Play listing links to THIS URL — keep the route /inkfall/privacy/.
+   */
+  const updated = '2 December 2026';
+</script>
+
+<svelte:head>
+  <title>INKFALL Privacy Policy | GameDevJug</title>
+  <meta
+    name="description"
+    content="What data INKFALL, the Android drawing puzzle game by GameDevJug, collects, why, who it is shared with, and your rights."
+  />
+</svelte:head>
+
+<article class="policy">
+  <p class="crumb"><a href="{base}/">&larr; GameDevJug</a></p>
+
+  <h1>INKFALL Privacy Policy</h1>
+  <p class="meta">Last updated: {updated}</p>
+
+  <p class="lead">
+    This policy covers <strong>INKFALL</strong>, our physics drawing puzzle game for Android phones,
+    distributed through Google Play. In short: the game has <strong>no accounts</strong>, your progress stays
+    <strong>on your phone</strong>, and the only data that leaves it is what Google needs to show ads.
+  </p>
+
+  <h2>1. Who we are</h2>
+  <p>
+    <strong>JASPERO d.o.o.</strong> ("we", "us") &mdash; a limited liability company registered in Croatia,
+    OIB 38473301731, Drniška ulica 9, Osijek, Croatia &mdash; is the <em>data controller</em> for INKFALL.
+    <strong>GameDevJug</strong> is the studio brand INKFALL is made under. INKFALL may appear on Google Play
+    under the developer account of our publishing partner; we remain responsible for the data described here.
+  </p>
+  <p>Privacy contact: <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a></p>
+
+  <h2>2. Data that stays on your phone</h2>
+  <p>
+    INKFALL saves the following <strong>only on your device</strong>, in the game's private storage. It is
+    never sent to us &mdash; we do not run any servers for INKFALL and cannot see it:
+  </p>
+  <ul>
+    <li>levels unlocked, stars, best ink use and play counts;</li>
+    <li>ink pots (lives) and when they refill;</li>
+    <li>settings (sound, vibration, hints);</li>
+    <li>
+      your in-game <strong>nickname</strong>. Nicknames are built only from preset words (for example
+      "LuckyPanda42") &mdash; you cannot type one, so it can never contain your real name.
+    </li>
+  </ul>
+  <p>Uninstalling the game, or "Reset progress" in Settings, deletes this data.</p>
+
+  <h2>3. Advertising (Google AdMob)</h2>
+  <p>
+    INKFALL is free and shows ads: an ad break every 20 levels, and optional ads you can choose to watch to
+    refill your ink pots. Ads are provided by <strong>Google AdMob</strong> (Google LLC / Google Ireland Ltd).
+    To choose, show and measure ads, and to prevent ad fraud, the AdMob software in the game collects:
+  </p>
+  <table>
+    <thead><tr><th>Data</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Advertising ID of your device</td><td>Ad selection, frequency capping, measurement, fraud prevention</td></tr>
+      <tr><td>IP address (used to estimate your approximate location, e.g. country)</td><td>Showing ads relevant to your region, fraud prevention</td></tr>
+      <tr><td>Device and app information (model, OS version, language, app version)</td><td>Showing ads that work on your device</td></tr>
+      <tr><td>Ad interactions (ads shown, taps, whether a rewarded ad was watched to the end)</td><td>Measurement, rewarding you, fraud prevention</td></tr>
+      <tr><td>Crash and diagnostic data from the ads software</td><td>Keeping ads working</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Google processes this data under its own policies:
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information
+    from apps that use its services</a> and the
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. We never receive
+    your advertising ID or IP address ourselves &mdash; we only see totals (for example, how many ads were shown).
+  </p>
+  <p>
+    <strong>Your choice (EEA, UK, Switzerland).</strong> Before any personalised ads are shown, the game asks
+    for your consent using Google's consent message. You can change your choice at any time in
+    <strong>Settings &rarr; Ad privacy</strong>. If you do not consent, you may still see non-personalised ads.
+  </p>
+  <p>
+    <strong>Everywhere:</strong> you can reset or delete your advertising ID, or opt out of personalised ads, in
+    your phone's settings (Settings &rarr; Google &rarr; Ads, or Settings &rarr; Privacy &rarr; Ads).
+  </p>
+
+  <h2>4. Google Play</h2>
+  <p>
+    Downloads, updates and crash reports for INKFALL are handled by Google Play under Google's terms. If your
+    phone is set to share usage and diagnostics with Google, Google may give us anonymous crash and performance
+    reports. If we add online leaderboards in the future, they will use <strong>Google Play Games</strong>,
+    which receives your score and in-game nickname; we will update this policy before that feature ships.
+  </p>
+
+  <h2>5. Why we process data, and our legal basis</h2>
+  <table>
+    <thead><tr><th>Purpose</th><th>Legal basis (GDPR Art. 6)</th></tr></thead>
+    <tbody>
+      <tr><td>Personalised ads (EEA, UK, Switzerland)</td><td>Your consent (Art. 6(1)(a)), which you can withdraw in Settings &rarr; Ad privacy</td></tr>
+      <tr><td>Non-personalised ads, ad measurement and fraud prevention</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; funding a free game</td></tr>
+      <tr><td>Responding to your privacy or support requests</td><td>Legal obligation (Art. 6(1)(c)) / legitimate interests</td></tr>
+    </tbody>
+  </table>
+  <p>We do <strong>not sell</strong> your personal data. INKFALL has no chat and no in-app purchases.</p>
+
+  <h2>6. International transfers</h2>
+  <p>
+    Google may process ad data outside the European Economic Area, including in the United States. Such
+    transfers are covered by Google's safeguards under GDPR Chapter V (the EU&ndash;US Data Privacy Framework
+    and the European Commission's Standard Contractual Clauses).
+  </p>
+
+  <h2>7. How long data is kept</h2>
+  <ul>
+    <li><strong>Game data on your phone</strong> &mdash; until you reset progress or uninstall the game.</li>
+    <li><strong>Ad data</strong> &mdash; kept by Google according to its retention policies.</li>
+    <li><strong>Emails you send us</strong> &mdash; for as long as needed to answer you, and then deleted.</li>
+  </ul>
+
+  <h2>8. Children</h2>
+  <p>
+    INKFALL is intended for players aged 13 and over and is not directed at children under 13. We do not
+    knowingly collect personal data from children under 13. Where local law sets a higher age of digital
+    consent, a parent or guardian must agree. If you believe a child's data has been collected, contact us and
+    we will help remove it.
+  </p>
+
+  <h2>9. Your rights</h2>
+  <p>If you are in the EEA or UK, you have the right to:</p>
+  <ul>
+    <li>access, correct or delete personal data held about you;</li>
+    <li>restrict or object to processing, including processing based on legitimate interests;</li>
+    <li>withdraw consent at any time (Settings &rarr; Ad privacy);</li>
+    <li>data portability.</li>
+  </ul>
+  <p>
+    Because INKFALL has no accounts and we hold no data that identifies you, most requests are handled directly
+    on your phone (reset progress, uninstall, reset your advertising ID) or with Google. You can always email
+    <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a> and we will help; we respond within one month.
+  </p>
+  <p>
+    You may complain to a data protection authority. In Croatia this is the Personal Data Protection Agency
+    (AZOP, <a href="https://azop.hr" rel="noopener">azop.hr</a>); you may also complain to the authority where
+    you live.
+  </p>
+  <h3>Residents of California and other US states</h3>
+  <p>
+    We do not sell personal information. Ads in INKFALL may be personalised by Google unless you opt out in your
+    phone's ad settings. You may contact us using the address above; we will not discriminate against you for
+    exercising your rights.
+  </p>
+
+  <h2>10. Security</h2>
+  <p>
+    Game data stays in the app's private storage on your phone. Data sent by the ads software travels over
+    encrypted connections (HTTPS/TLS).
+  </p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>
+    We will update this policy when INKFALL changes (for example, when leaderboards arrive). The "last updated"
+    date always shows the current version. If a change materially affects you, we will tell you in the game
+    before it takes effect.
+  </p>
+
+  <h2>12. Contact</h2>
+  <p>
+    Questions about this policy or your data:
+    <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a>
+  </p>
+  <p class="addr">
+    JASPERO d.o.o.<br />
+    Drniška ulica 9<br />
+    Osijek, Croatia<br />
+    OIB 38473301731
+  </p>
+</article>
+
+<style>
+  .policy {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+    width: 100%;
+    font-size: 1rem;
+  }
+  .crumb { margin: 0 0 2rem; font-size: .86rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.2rem); letter-spacing: -.025em; margin: 0 0 .4rem; font-weight: 800; }
+  .meta { color: var(--muted); font-size: .88rem; margin: 0 0 1.75rem; }
+  .lead { font-size: 1.05rem; color: #c8d0da; margin: 0 0 2.5rem; }
+  h2 {
+    font-size: 1.2rem;
+    margin: 2.75rem 0 .7rem;
+    letter-spacing: -.015em;
+    font-weight: 700;
+    padding-bottom: .45rem;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 1rem; margin: 1.9rem 0 .5rem; font-weight: 700; }
+  p { color: #bcc5d0; margin: 0 0 1rem; }
+  strong { color: var(--text); }
+  em { color: var(--muted); }
+  ul { padding-left: 1.35rem; margin: 0 0 1rem; color: #bcc5d0; }
+  li { margin: .4rem 0; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.5rem; font-size: .9rem; display: block; overflow-x: auto; }
+  th, td { border: 1px solid var(--line); padding: .6rem .75rem; text-align: left; vertical-align: top; color: #bcc5d0; }
+  th { background: var(--bg-card); color: var(--text); font-weight: 600; }
+  .addr {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: .9rem 1.1rem;
+    font-size: .9rem;
+    line-height: 1.7;
+  }
+</style>
