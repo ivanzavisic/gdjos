@@ -7,7 +7,7 @@
    * (from v1.0.2) has online RANKS through Google Play Games leaderboards.
    * The Google Play listing links to THIS URL — keep the route /inkfall/privacy/.
    */
-  const updated = '2 December 2026';
+  const updated = '3 December 2026';
 </script>
 
 <svelte:head>
@@ -51,8 +51,8 @@
     <li>ink pots (lives) and when they refill;</li>
     <li>settings (sound, vibration, hints);</li>
     <li>
-      your in-game <strong>nickname</strong>. Nicknames are built only from preset words (for example
-      "LuckyPanda42") &mdash; you cannot type one, so it can never contain your real name.
+      your in-game <strong>nickname</strong>. You get a random one made of preset words (for example
+      "LuckyPanda42"), and from version 1.0.4 you can type your own (see section 4a).
     </li>
   </ul>
   <p>Uninstalling the game, or "Reset progress" in Settings, deletes this data.</p>
@@ -104,7 +104,7 @@
   </p>
   <ul>
     <li>the number of levels you have solved and your total stars;</li>
-    <li>your in-game nickname (preset words only, for example "LuckyPanda42").</li>
+    <li>your in-game nickname (a random preset name such as "LuckyPanda42", or a name you typed).</li>
   </ul>
   <p>
     Google links this to your Google Play Games player profile. Other players can see your
@@ -113,6 +113,23 @@
     <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>; you can manage or
     delete your Play Games profile and its data in the Google Play Games settings on your phone or at
     <a href="https://myaccount.google.com" rel="noopener">myaccount.google.com</a>.
+  </p>
+
+  <h3>4a. Nicknames you type, and reporting names</h3>
+  <p>
+    Your nickname is shown to everyone in RANKS, so please <strong>do not use your real full name</strong> or anything
+    that identifies you. Nicknames are 3&ndash;16 letters or numbers. These are not allowed: rude, sexual, hateful or
+    bullying names, names about drugs or violence, and names that pretend to be us or Google. The game blocks many
+    such words before a name is saved.
+  </p>
+  <p>
+    In RANKS you can tap another player's row and choose <strong>Report name</strong>. This opens your email app with
+    a message to us containing the reported nickname, its rank, levels, stars and its Google Play Games player
+    ID. The name is hidden on your phone straight away. We check every report and, if the name breaks these rules,
+    hide it for all players by adding that player ID or name to a public list on this website
+    (<a href="{base}/inkfall/blocked.txt">gamedevjug.org/inkfall/blocked.txt</a>), which the game downloads. A hidden
+    player shows as "Player" in RANKS, and their typed name is reset to a random preset name. We keep report emails
+    only as long as needed to handle them.
   </p>
 
   <h2>5. Why we process data, and our legal basis</h2>
@@ -140,7 +157,8 @@
     <li><strong>Ad data</strong> &mdash; kept by Google according to its retention policies.</li>
     <li><strong>RANKS scores and nickname</strong> &mdash; kept by Google Play Games while your Play Games
       profile exists, or until you delete it.</li>
-    <li><strong>Emails you send us</strong> &mdash; for as long as needed to answer you, and then deleted.</li>
+    <li><strong>Blocked player IDs and names</strong> &mdash; for as long as the game is available.</li>
+    <li><strong>Emails you send us</strong> (including name reports) &mdash; for as long as needed to answer you, and then deleted.</li>
   </ul>
 
   <h2>8. Children</h2>
