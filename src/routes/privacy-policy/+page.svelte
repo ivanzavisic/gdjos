@@ -33,7 +33,8 @@
   </p>
   <p>
     <strong>Mobile games have their own policy</strong>, because they work differently (no accounts, ads by
-    Google AdMob): <a href="{base}/inkfall/privacy/">INKFALL Privacy Policy</a>.
+    Google AdMob): <a href="{base}/inkfall/privacy/">INKFALL Privacy Policy</a>,
+    <a href="{base}/snake-run/privacy/">SNAKE RUN Privacy Policy</a>.
   </p>
 
   <h2>1. Who we are</h2>
