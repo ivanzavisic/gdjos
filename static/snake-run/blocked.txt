@@ -1,0 +1,2 @@
+# SNAKE RUN RANKS blocklist — the game downloads this file (see /snake-run/privacy/ section 4a).
+# One entry per line: a Google Play Games player id, or name:SomeNickname. Lines starting with # are ignored.
