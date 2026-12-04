@@ -41,6 +41,21 @@
       art: '/inkfall-key-art.webp',
       artFocus: 'center',
       hue: 190
+    },
+    {
+      title: 'SNAKE RUN',
+      genre: 'Arcade shooter',
+      status: 'Out now',
+      blurb: 'Shoot the snake winding down through the apples: every hit splits it in two. Dodge the alien phage, beetles and flies, clear waves and chase the high score. Free on Google Play.',
+      platform: 'android',
+      store: 'Android · Google Play',
+      // Live on Google Play since 2026-12-04: the card goes straight to the store page (new tab). The art
+      // is the game's main menu (logo, demo snake, points table), cropped square from the 1080 x 1920 store screenshot.
+      href: 'https://play.google.com/store/apps/details?id=com.snakerun.game',
+      external: true,
+      art: '/snake-run-key-art.webp',
+      artFocus: 'center',
+      hue: 120
     }
   ];
 
@@ -51,7 +66,7 @@
   <title>GameDevJug — independent game studio</title>
   <meta
     name="description"
-    content="GameDevJug is an independent game studio: AGENTOS, a free robot arena shooter for PC on the Epic Games Store, and INKFALL, a free physics drawing puzzle for Android on Google Play."
+    content="GameDevJug is an independent game studio: AGENTOS, a free robot arena shooter for PC on the Epic Games Store, INKFALL, a free physics drawing puzzle, and SNAKE RUN, a free arcade shooter, both for Android on Google Play."
   />
 </svelte:head>
 
