@@ -1,0 +1,2 @@
+# SCORCHY RANKS blocklist — the game downloads this file (see /scorchy/privacy/ section 4a).
+# One entry per line: a Google Play Games player id, or name:SomeNickname. Lines starting with # are ignored.
