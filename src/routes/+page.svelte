@@ -1,72 +1,35 @@
 <script>
   import { base } from '$app/paths';
+  import GameCard from '$lib/GameCard.svelte';
+  import { pcGames, androidGames } from '$lib/games.js';
 
   /**
-   * The studio's catalogue: one entry per game that exists — a showcase that lists games that do not
-   * exist is the fastest way to lose a reader's trust. The grid takes more entries without changing
-   * anything but this array, shown in its order (released games first, then the newest). An entry with
-   * no `href` is not a link (no store page yet): it shows its status instead of "View game".
-   *
-   * `platform` is 'pc' or 'android' and drives the badge in the card's top-right corner plus the
-   * `store` line, so a PC game and a phone game can never be mistaken for each other.
+   * The home page shows the PC games one by one (there will only ever be a few) and ONE card for all the
+   * Android games, which lead to /android-games/ (owner, 2026-12-11: "we will have 2-3 PC games in our
+   * lifetime and 100+ android games"). The catalogue itself lives in $lib/games.js.
    */
-  const games = [
-    {
-      title: 'AGENTOS',
-      genre: 'Robot arena shooter',
-      status: 'Out now',
-      blurb: 'Ricochet lasers, dashes, rappels and shields — 1V1 to 3V3 duels and three modes: ORB RUSH, RAMBALL, BREACH. Free on the Epic Games Store.',
-      platform: 'pc',
-      store: 'PC · Epic Games Store',
-      // Live on the Epic Games Store since 2026-10-30: the card goes straight to the store page.
-      // `external` opens it in a new tab. The key art is the game's splash with no lettering on it
-      // (Content/Data/UI/SplashZeroText1920x1080.png in the game's repo), resized to 1200 x 675 WebP.
-      href: 'https://store.epicgames.com/p/agentos-73f365',
-      external: true,
-      art: '/agentos-key-art.webp',
-      artFocus: '48% 40%',
-      hue: 268
-    },
-    {
-      title: 'INKFALL',
-      genre: 'Physics drawing puzzle',
-      status: 'Out now',
-      blurb: 'Draw · Drop · Deliver. Draw ink lines to guide glowing orbs past saws, lasers, portals and black holes into the cup. 1200 levels across 12 themed seasons. Free on Google Play.',
-      platform: 'android',
-      store: 'Android · Google Play',
-      // Live on Google Play since 2026-12-02: the card goes straight to the store page (new tab). The art
-      // is the game's main menu (logo + live physics demo), cropped square from a 1080 x 2400 emulator screenshot.
-      href: 'https://play.google.com/store/apps/details?id=com.inkfall.game',
-      external: true,
-      art: '/inkfall-key-art.webp',
-      artFocus: 'center',
-      hue: 190
-    },
-    {
-      title: 'SNAKE RUN',
-      genre: 'Arcade shooter',
-      status: 'Out now',
-      blurb: 'Shoot the snake winding down through the apples: every hit splits it in two. Dodge the alien phage, beetles and flies, clear waves and chase the high score. Free on Google Play.',
-      platform: 'android',
-      store: 'Android · Google Play',
-      // Live on Google Play since 2026-12-04: the card goes straight to the store page (new tab). The art
-      // is the game's main menu (logo, demo snake, points table), cropped square from the 1080 x 1920 store screenshot.
-      href: 'https://play.google.com/store/apps/details?id=com.snakerun.game',
-      external: true,
-      art: '/snake-run-key-art.webp',
-      artFocus: 'center',
-      hue: 120
-    }
-  ];
+  const androidCard = {
+    title: 'ANDROID GAMES',
+    genre: `${androidGames.length} games for your phone`,
+    status: `${androidGames.length} games`,
+    blurb: `Check out our Android games: ${androidGames.map((a) => a.title).join(', ').replace(/, ([^,]*)$/, ' and $1')}. All free on Google Play.`,
+    platform: 'android',
+    store: 'Android · Google Play',
+    href: '/android-games/',
+    // A 3 x 2 grid of the games' own card art plus a "+" tile (more to come). Remake it when a game is added.
+    art: '/android-games-art.webp',
+    more: 'See all Android games →',
+    hue: 190
+  };
 
-  const platformLabel = { pc: 'PC', android: 'ANDROID' };
+  const games = [...pcGames, androidCard];
 </script>
 
 <svelte:head>
   <title>GameDevJug — independent game studio</title>
   <meta
     name="description"
-    content="GameDevJug is an independent game studio: AGENTOS, a free robot arena shooter for PC on the Epic Games Store, INKFALL, a free physics drawing puzzle, and SNAKE RUN, a free arcade shooter, both for Android on Google Play."
+    content="GameDevJug is an independent game studio: AGENTOS, a free robot arena shooter for PC on the Epic Games Store, and free Android games on Google Play."
   />
 </svelte:head>
 
@@ -98,47 +61,7 @@
 
   <div class="games">
     {#each games as g}
-      <svelte:element
-        this={g.href ? 'a' : 'article'}
-        class="game-card"
-        class:soon={!g.href}
-        href={g.href ? (g.external ? g.href : `${base}${g.href}`) : undefined}
-        target={g.href && g.external ? '_blank' : undefined}
-        rel={g.href && g.external ? 'noopener' : undefined}
-        style="--hue: {g.hue}"
-      >
-        {#if g.art}
-          <img
-            class="game-art game-img"
-            src="{base}{g.art}"
-            alt=""
-            loading="lazy"
-            style="object-position: {g.artFocus ?? 'center'}"
-          />
-        {:else}
-          <span class="game-art" aria-hidden="true"><span class="game-mark">{g.title}</span></span>
-        {/if}
-        <span class="game-status">{g.status}</span>
-        <span class="game-platform" class:android={g.platform === 'android'}>
-          {#if g.platform === 'android'}
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" /><path d="M10.5 18.5h3" /></svg>
-          {:else}
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5" /><path d="M9 20.5h6M12 16.5v4" /></svg>
-          {/if}
-          {platformLabel[g.platform]}
-        </span>
-        <span class="game-body">
-          <span class="game-title">{g.title}</span>
-          <span class="game-genre">{g.genre}</span>
-          <span class="game-store">{g.store}</span>
-          <span class="game-blurb">{g.blurb}</span>
-          {#if g.href}
-            <span class="game-more">View game →</span>
-          {:else}
-            <span class="game-more">Coming to Google Play</span>
-          {/if}
-        </span>
-      </svelte:element>
+      <GameCard {g} />
     {/each}
   </div>
 </section>
@@ -276,127 +199,11 @@
   .section-head p { margin: 0; color: var(--muted); font-size: .95rem; }
 
   /* ---------- games grid ---------- */
-  /*
-   * 400 wide, as specified; `max-width: 100%` keeps it from overflowing a phone, where a fixed 400px
-   * would force the whole page to scroll sideways. No fixed height: every card's art is the SAME
-   * square (below), the row stretches the cards to one height, and "View game" sits on the bottom
-   * edge - so two cards line up whatever their art's own shape or their blurb's length.
-   */
+  /* The cards themselves are $lib/GameCard.svelte (shared with /android-games/). */
   .games {
     display: flex;
     flex-wrap: wrap;
     gap: 1.5rem;
-  }
-  .game-card {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    width: 400px;
-    max-width: 100%;
-    background: var(--bg-card);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    overflow: hidden;
-    text-decoration: none;
-    color: inherit;
-    transition: border-color .18s, transform .18s;
-  }
-  .game-card:hover,
-  .game-card:focus-visible {
-    border-color: var(--accent-dim);
-    transform: translateY(-3px);
-  }
-  .game-art {
-    flex: none;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    background:
-      radial-gradient(75% 65% at 32% 28%, hsl(var(--hue) 70% 42% / .55), transparent 62%),
-      radial-gradient(70% 60% at 72% 72%, hsl(calc(var(--hue) + 40) 70% 38% / .40), transparent 60%),
-      var(--bg-raised);
-  }
-  /* Real key art. Takes the same square as the gradient it replaces; `object-fit: cover` crops the
-     landscape image around `artFocus` instead of squashing it. */
-  .game-img {
-    display: block;
-    object-fit: cover;
-    background: #000;
-  }
-  .game-status {
-    position: absolute;
-    top: .9rem;
-    left: .9rem;
-    display: inline-flex;
-    align-items: center;
-    gap: .45rem;
-    padding: .3rem .65rem;
-    border-radius: 999px;
-    background: rgba(0, 0, 0, .55);
-    border: 1px solid var(--line);
-    font-size: .72rem;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  .game-body {
-    flex: 1 1 auto;
-    display: flex;
-    flex-direction: column;
-    gap: .4rem;
-    padding: 1.15rem 1.25rem 1.35rem;
-    border-top: 1px solid var(--line);
-    background: var(--bg-card);
-  }
-  /* Platform badge (top-right): PC in the studio green, Android in cyan, each with its own device icon. */
-  .game-platform {
-    position: absolute;
-    top: .9rem;
-    right: .9rem;
-    display: inline-flex;
-    align-items: center;
-    gap: .4rem;
-    padding: .3rem .65rem;
-    border-radius: 999px;
-    background: rgba(0, 0, 0, .6);
-    border: 1px solid var(--accent-dim);
-    color: var(--accent);
-    font-size: .72rem;
-    font-weight: 800;
-    letter-spacing: .08em;
-  }
-  .game-platform.android { border-color: #1fb5d6; color: #4fdcff; }
-  .game-platform svg {
-    width: 14px;
-    height: 14px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-  .game-store { font-size: .85rem; font-weight: 600; color: var(--text); opacity: .85; }
-  .game-title { font-size: 1.5rem; font-weight: 700; letter-spacing: -.01em; }
-  .game-genre { font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
-  .game-blurb { color: var(--muted); font-size: .95rem; line-height: 1.5; }
-  .game-more { margin-top: auto; padding-top: .35rem; font-size: .88rem; color: var(--text); opacity: .75; }
-  .game-card:hover .game-more { opacity: 1; }
-
-  /* A game with no page to go to yet: not a link, so it does not lift or light up on hover. */
-  .game-card.soon:hover { border-color: var(--line); transform: none; }
-  .soon .game-more { color: var(--muted); }
-  /* The placeholder's wordmark, until there is key art: faint, so it reads as art and not as a title. */
-  .game-art { position: relative; display: block; overflow: hidden; }
-  .game-mark {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 3.4rem;
-    font-weight: 900;
-    letter-spacing: -.03em;
-    color: rgba(255, 255, 255, .07);
-    user-select: none;
   }
 
   /* ---------- about ---------- */
