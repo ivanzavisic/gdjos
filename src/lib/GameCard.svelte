@@ -21,6 +21,14 @@
   rel={g.href && g.external ? 'noopener' : undefined}
   style="--hue: {g.hue}"
 >
+  <span class="game-platform" class:android={g.platform === 'android'}>
+    {#if g.platform === 'android'}
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" /><path d="M10.5 18.5h3" /></svg>
+    {:else}
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5" /><path d="M9 20.5h6M12 16.5v4" /></svg>
+    {/if}
+    {platformLabel[g.platform]}
+  </span>
   {#if g.art}
     <img
       class="game-art game-img"
@@ -32,15 +40,7 @@
   {:else}
     <span class="game-art" aria-hidden="true"><span class="game-mark">{g.title}</span></span>
   {/if}
-  <span class="game-status">{g.status}</span>
-  <span class="game-platform" class:android={g.platform === 'android'}>
-    {#if g.platform === 'android'}
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" /><path d="M10.5 18.5h3" /></svg>
-    {:else}
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5" /><path d="M9 20.5h6M12 16.5v4" /></svg>
-    {/if}
-    {platformLabel[g.platform]}
-  </span>
+  {#if g.status}<span class="game-status">{g.status}</span>{/if}
   <span class="game-body">
     <span class="game-title">{g.title}</span>
     <span class="game-genre">{g.genre}</span>
@@ -94,7 +94,7 @@
   }
   .game-status {
     position: absolute;
-    top: .9rem;
+    top: 3.15rem;
     left: .9rem;
     display: inline-flex;
     align-items: center;
@@ -117,27 +117,25 @@
     border-top: 1px solid var(--line);
     background: var(--bg-card);
   }
-  /* Platform badge (top-right): PC in the studio green, Android in cyan, each with its own device icon. */
+  /* Platform band (owner 2026-12-11: the PC / ANDROID tags must be easy to see): a solid strip across the top
+     of the card, above the art, PC in the studio green and Android in cyan, each with its own device icon. */
   .game-platform {
-    position: absolute;
-    top: .9rem;
-    right: .9rem;
-    display: inline-flex;
+    flex: none;
+    display: flex;
     align-items: center;
-    gap: .4rem;
-    padding: .3rem .65rem;
-    border-radius: 999px;
-    background: rgba(0, 0, 0, .6);
-    border: 1px solid var(--accent-dim);
-    color: var(--accent);
-    font-size: .72rem;
-    font-weight: 800;
-    letter-spacing: .08em;
+    justify-content: center;
+    gap: .5rem;
+    padding: .55rem 1rem;
+    background: var(--accent);
+    color: #05210f;
+    font-size: .85rem;
+    font-weight: 900;
+    letter-spacing: .14em;
   }
-  .game-platform.android { border-color: #1fb5d6; color: #4fdcff; }
+  .game-platform.android { background: #4fdcff; color: #032430; }
   .game-platform svg {
-    width: 14px;
-    height: 14px;
+    width: 17px;
+    height: 17px;
     fill: none;
     stroke: currentColor;
     stroke-width: 2;

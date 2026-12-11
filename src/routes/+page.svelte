@@ -11,7 +11,7 @@
   const androidCard = {
     title: 'ANDROID GAMES',
     genre: `${androidGames.length} games for your phone`,
-    status: `${androidGames.length} games`,
+    // no status pill: it is lost on the collage, and the genre line already gives the count
     blurb: `Check out our Android games: ${androidGames.map((a) => a.title).join(', ').replace(/, ([^,]*)$/, ' and $1')}. All free on Google Play.`,
     platform: 'android',
     store: 'Android · Google Play',
