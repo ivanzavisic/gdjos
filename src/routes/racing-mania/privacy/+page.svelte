@@ -3,13 +3,13 @@
 
   /*
    * RACING MANIA's own policy (Android, Google Play), modelled on ROAD RUSH's. No accounts and no Play Games. Ads
-   * through Google AdMob (one full-screen ad after every 3 finished races, never in a 1v1, with Google's consent
+   * through Google AdMob (one full-screen ad after every 3 finished races and after every finished 1v1 race, with Google's consent
    * message). Live 1v1 (friend rooms + online matchmaking) through Firebase Realtime Database in Belgium with an
    * anonymous Firebase sign-in (section 4).
    * The game (Settings -> Privacy) and the Google Play listing link to THIS URL: keep the route /racing-mania/privacy/.
-   * If the ad rule (Ads.EVERY) or what a 1v1 sends changes, change sections 3 and 4 here too.
+   * If the ad rule (Ads.EVERY, Ads.DUEL_EVERY) or what a 1v1 sends changes, change sections 3 and 4 here too.
    */
-  const updated = '9 December 2026';
+  const updated = '12 December 2026';
 </script>
 
 <svelte:head>
@@ -54,8 +54,8 @@
 
   <h2>3. Advertising (Google AdMob)</h2>
   <p>
-    RACING MANIA is free and shows ads: one full-screen ad after every 3 finished races, between races, never during
-    one and never in a 1V1 race. There are no banner ads and no ads you watch for a reward. Ads are provided by
+    RACING MANIA is free and shows ads: one full-screen ad after every 3 finished races, and one after every
+    finished 1V1 race, always between races, never during one. There are no banner ads and no ads you watch for a reward. Ads are provided by
     <strong>Google AdMob</strong> (Google LLC / Google Ireland Ltd). To choose, show and measure ads, and to prevent
     ad fraud, the AdMob software in the game collects:
   </p>
