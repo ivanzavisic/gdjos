@@ -3,13 +3,13 @@
 
   /*
    * ROAD RUSH's own policy (Android, Google Play), modelled on SNAKE RUN's. No accounts and no servers of ours; ads
-   * through Google AdMob (one full-screen ad after every 4 game overs, with Google's consent message) and online
+   * through Google AdMob (one full-screen ad after every 4 game overs in the endless run and after every 8 level attempts in SEASONS, with Google's consent message) and online
    * RANKS through one Google Play Games leaderboard. Nicknames: a random preset name, or one the player types
    * (section 4a: word filter, Report name, blocklist at static/road-rush/blocked.txt).
    * The game (Settings -> Privacy) and the Google Play listing link to THIS URL — keep the route /road-rush/privacy/.
    * If the ad rule in the game changes (Ads.EVERY), change section 3 here too.
    */
-  const updated = '12 December 2026';
+  const updated = '13 December 2026';
 </script>
 
 <svelte:head>
@@ -27,10 +27,10 @@
   <p class="meta">Last updated: {updated}</p>
 
   <p class="lead">
-    This policy covers <strong>ROAD RUSH</strong>, our endless road-drawing game for Android phones, distributed
-    through Google Play. In short: the game has <strong>no accounts of its own</strong>, your score and settings stay
+    This policy covers <strong>ROAD RUSH</strong>, our road-drawing game for Android phones (an endless run and 1200 levels in 24 seasons), distributed
+    through Google Play. In short: the game has <strong>no accounts of its own</strong>, your scores, level progress and settings stay
     <strong>on your phone</strong>, and the only data that leaves it is what Google needs to show ads and, if
-    you are signed in to Google Play Games, your nickname and best score for the online RANKS.
+    you are signed in to Google Play Games, your nickname, best score and highest level for the online RANKS.
   </p>
 
   <h2>1. Who we are</h2>
@@ -50,7 +50,8 @@
   </p>
   <ul>
     <li>your best score;</li>
-    <li>two counters: how many runs you have finished, and how many since the last ad;</li>
+    <li>your SEASONS progress: the highest level you finished and the stars you earned on each level;</li>
+    <li>counters: how many runs you have finished, and how many runs and level attempts since the last ad;</li>
     <li>settings (sound, vibration, the look you chose);</li>
     <li>
       your in-game <strong>nickname</strong>: a random one made of preset words (for example "LuckyPanda42"), or
@@ -61,7 +62,7 @@
 
   <h2>3. Advertising (Google AdMob)</h2>
   <p>
-    ROAD RUSH is free and shows ads: one full-screen ad after every 4 game overs, between runs, never during one.
+    ROAD RUSH is free and shows ads: one full-screen ad after every 4 game overs in the endless run, and after every 8 level attempts (finished or not) in SEASONS &mdash; always between runs, never during one.
     There are no banner ads and no ads you watch for a reward. Ads are provided by <strong>Google AdMob</strong>
     (Google LLC / Google Ireland Ltd). To choose, show and measure ads, and to prevent ad fraud, the AdMob software
     in the game collects:
@@ -106,12 +107,12 @@
     signed in, the game sends to Google Play Games:
   </p>
   <ul>
-    <li>your best score;</li>
+    <li>your best score and the highest level you finished;</li>
     <li>your in-game nickname (a random preset name such as "LuckyPanda42", or a name you typed).</li>
   </ul>
   <p>
     Google links this to your Google Play Games player profile. Other players can see your
-    <strong>nickname, rank and best score</strong> in RANKS &mdash; never your Google account name, email or
+    <strong>nickname, rank, best score and highest level</strong> in RANKS &mdash; never your Google account name, email or
     photo. We use this data only to show the leaderboard. Google Play Games processes it under the
     <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>; you can manage or
     delete your Play Games profile and its data in the Google Play Games settings on your phone or at
