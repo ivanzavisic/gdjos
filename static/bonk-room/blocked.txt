@@ -1,0 +1,2 @@
+# BONK ROOM RANKS blocklist — the game downloads this file (see /bonk-room/privacy/ section 5a).
+# One entry per line: a Google Play Games player id, or name:SomeNickname. Lines starting with # are ignored.
