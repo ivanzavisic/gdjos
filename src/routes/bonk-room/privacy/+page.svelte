@@ -24,7 +24,7 @@
   <p class="meta">Last updated: {updated}</p>
 
   <p class="lead">
-    This policy covers <strong>BONK ROOM</strong>, our bouncy blob arena game for Android phones, made for <strong>players of all ages</strong>. In short: the game has <strong>no accounts</strong>, progress stays <strong>on your phone</strong>, children get only <strong>non-personalised, G-rated ads</strong>, and online leaderboards and nicknames are only for players 13 and over.
+    This policy covers <strong>BONK ROOM</strong>, our bouncy blob arena game for Android phones, made for <strong>players of all ages</strong>. In short: progress stays <strong>on your phone</strong>, children get only <strong>non-personalised, G-rated ads</strong>, and there are <strong>no accounts, no sign-in, no leaderboards, no player names and no chat</strong>.
   </p>
 
   <h2>1. Who we are</h2>
@@ -41,18 +41,21 @@
     BONK ROOM is made for players of all ages, including children under 13. The first time the game starts it asks
     for the player's <strong>year of birth</strong>. The year itself is <strong>not stored and not sent anywhere</strong>:
     the game only keeps, on the phone, whether the player is <strong>under 13</strong> or <strong>13 or over</strong>.
-    Nothing described in sections 4 and 5 starts before this question is answered.
+    Nothing described in section 4 starts before this question is answered.
   </p>
   <p>For players <strong>under 13</strong>:</p>
   <ul>
     <li>ads are shown only in Google's child-directed mode: <strong>no personalised ads, no advertising ID,
       no remarketing</strong>, and only ads rated suitable for general audiences (G), from Google's
       Families-certified ad network;</li>
-    <li>the game does <strong>not</strong> use Google Play Games, has no online leaderboards, no nickname and
-      never shows the consent message for ads;</li>
+    <li>the game never shows the consent message for ads;</li>
     <li>links that leave the game (such as this policy) first ask a simple question meant for a grown-up.</li>
   </ul>
-  <p>The game has no chat, no sharing, no accounts of its own, no in-app purchases and does not use your location.</p>
+  <p>
+    BONK ROOM has <strong>no accounts, no sign-in, no leaderboards, no player names and no chat</strong>, for players of
+    any age. Nothing you do in the game is shown to other players. The game also has no sharing, no in-app purchases
+    and does not use your location.
+  </p>
 
   <h2>3. Data that stays on your phone</h2>
   <p>
@@ -62,8 +65,7 @@
   <ul>
     <li>rooms unlocked, stars and your total bonks;</li>
     <li>settings (sound, music, vibration);</li>
-    <li>whether the player is under 13 or 13 and over (never the year of birth);</li>
-    <li>players 13 and over: your nickname (see section 5a).</li>
+    <li>whether the player is under 13 or 13 and over (never the year of birth).</li>
   </ul>
   <p>Uninstalling the game deletes this data.</p>
 
@@ -101,45 +103,18 @@
     advertising IDs or IP addresses ourselves &mdash; we only see totals (for example, how many ads were shown).
   </p>
 
-  <h2>5. Online leaderboards (Google Play Games) &mdash; 13 and over only</h2>
-  <p>
-    Players <strong>13 and over</strong> can see the <strong>RANKS</strong> screen, which uses <strong>Google Play
-    Games</strong> (Google LLC / Google Ireland Ltd). If you are signed in to Google Play Games on your phone, the game
-    signs you in automatically; you can play without it. When signed in, the game sends to Google Play Games your
-    <strong>total bonks</strong>, your <strong>total stars</strong> and your in-game <strong>nickname</strong>. Other
-    players see your nickname, rank, bonks and stars &mdash; never your Google account name, email or photo. Manage or
-    delete your Play Games profile in the Google Play Games settings or at
-    <a href="https://myaccount.google.com" rel="noopener">myaccount.google.com</a>.
-  </p>
-  <h3>5a. Nicknames (13 and over), and reporting names</h3>
-  <p>
-    Players 13 and over get a random nickname made of preset words and can type their own. Nicknames are shown to
-    everyone in RANKS, so please <strong>do not use your real name</strong> or anything that identifies you. Rude,
-    sexual, hateful or bullying names, names about drugs or violence, and names that pretend to be us or Google are
-    not allowed; the game blocks many such words before a name is saved.
-  </p>
-  <p>
-    In RANKS you can tap another player's row and choose <strong>Report name</strong>. This opens your email app with
-    a message to us containing the reported nickname, its rank and score and its Google Play Games player ID. We check
-    every report and, if the name breaks these rules, hide it for all players by adding that player ID or name to a
-    public list on this website (<a href="{base}/bonk-room/blocked.txt">gamedevjug.org/bonk-room/blocked.txt</a>),
-    which the game downloads. A hidden player shows as "Player". We keep report emails only as long as needed.
-  </p>
-  <p>For players under 13 the game never starts Google Play Games, has no nickname and downloads nothing.</p>
-
-  <h2>6. Why we process data, and our legal basis</h2>
+  <h2>5. Why we process data, and our legal basis</h2>
   <table>
     <thead><tr><th>Purpose</th><th>Legal basis (GDPR Art. 6)</th></tr></thead>
     <tbody>
       <tr><td>Personalised ads (13+, EEA, UK, Switzerland)</td><td>Your consent (Art. 6(1)(a)), which you can withdraw in Settings &rarr; Ad privacy</td></tr>
       <tr><td>Non-personalised and child-directed ads, ad measurement and fraud prevention</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; funding a free game</td></tr>
-      <tr><td>Online leaderboards through Google Play Games (13+)</td><td>Performance of the service you use (Art. 6(1)(b)); you can play without signing in</td></tr>
       <tr><td>Responding to privacy or support requests</td><td>Legal obligation (Art. 6(1)(c)) / legitimate interests</td></tr>
     </tbody>
   </table>
   <p>We do <strong>not sell</strong> personal data.</p>
 
-  <h2>7. Children and parents</h2>
+  <h2>6. Children and parents</h2>
   <p>
     We comply with the Google Play Families Policy and the US Children's Online Privacy Protection Act (COPPA).
     We do not knowingly collect personal information from children under 13 beyond what Google's child-directed ad
@@ -148,46 +123,45 @@
     child's data; uninstalling the game removes everything stored on the phone.
   </p>
 
-  <h2>8. International transfers</h2>
+  <h2>7. International transfers</h2>
   <p>
-    Google may process ad and Play Games data outside the European Economic Area, including in the United States.
+    Google may process ad data outside the European Economic Area, including in the United States.
     Such transfers are covered by Google's safeguards under GDPR Chapter V (the EU&ndash;US Data Privacy Framework and
     the European Commission's Standard Contractual Clauses).
   </p>
 
-  <h2>9. How long data is kept</h2>
+  <h2>8. How long data is kept</h2>
   <ul>
     <li><strong>Game data on the phone</strong> &mdash; until the game is uninstalled (or progress is reset).</li>
     <li><strong>Ad data</strong> &mdash; kept by Google according to its retention policies.</li>
-    <li><strong>Leaderboard scores</strong> &mdash; kept by Google Play Games while your Play Games profile exists.</li>
     <li><strong>Emails you send us</strong> &mdash; for as long as needed to answer you, then deleted.</li>
   </ul>
 
-  <h2>10. Your rights</h2>
+  <h2>9. Your rights</h2>
   <p>
     If you are in the EEA or UK, you have the right to access, correct or delete personal data, to restrict or
     object to processing, to withdraw consent at any time, and to data portability. Because BONK ROOM has no accounts
     and we hold no data that identifies you, most requests are handled on the phone (uninstall, reset the
-    advertising ID, delete your Play Games profile) or with Google. You can always email
+    advertising ID) or with Google. You can always email
     <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a>; we respond within one month. You may complain to
     a data protection authority: in Croatia AZOP (<a href="https://azop.hr" rel="noopener">azop.hr</a>), or the
     authority where you live. We do not sell personal information and will not discriminate against you for
     exercising your rights (California and other US states).
   </p>
 
-  <h2>11. Security</h2>
+  <h2>10. Security</h2>
   <p>
-    Game data stays in the app's private storage. Data sent by the ads software and to Google Play Games travels over
+    Game data stays in the app's private storage. Data sent by the ads software travels over
     encrypted connections (HTTPS/TLS).
   </p>
 
-  <h2>12. Changes to this policy</h2>
+  <h2>11. Changes to this policy</h2>
   <p>
     We update this policy when BONK ROOM changes. The "last updated" date always shows the current version. If a change
     materially affects you, we will tell you in the game before it takes effect.
   </p>
 
-  <h2>13. Contact</h2>
+  <h2>12. Contact</h2>
   <p>Questions about this policy or your data: <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a></p>
   <p class="addr">
     JASPERO d.o.o.<br />
