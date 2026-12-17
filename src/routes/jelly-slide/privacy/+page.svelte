@@ -4,8 +4,8 @@
   /*
    * JELLY SLIDE's own policy (Android, Google Play), modelled on Jelly Slide's. No accounts and no servers of ours; ads
    * through Google AdMob (one full-screen ad after every 5 completed levels, with Google's consent message) and
-   * online RANKS (total stars) through one Google Play Games leaderboard. Nicknames: a random preset name, or one the
-   * player types (section 4a: word filter, Report name, blocklist at static/jelly-slide/blocked.txt).
+   * online RANKS (total stars) through one Google Play Games leaderboard. Nicknames: random preset names only, players
+   * cannot type their own (owner 2026-12-17), so there is no report flow and no blocklist.
    * The game (Settings -> Privacy) and the Google Play listing link to THIS URL: keep the route /jelly-slide/privacy/.
    * If the ad rule in the game changes (Ads.EVERY), change section 3 here too.
    */
@@ -55,8 +55,8 @@
     <li>whether you have already seen the swipe tip;</li>
     <li>settings (sound, vibration);</li>
     <li>
-      your in-game <strong>nickname</strong>: a random one made of preset words (for example "LuckyPanda42"), or
-      one you type yourself in Settings &rarr; Name (see section 4a).
+      your in-game <strong>nickname</strong>: a random one made of preset words (for example "LuckyPanda42"). You can
+      roll a new one in Settings &rarr; Name, but you cannot type your own.
     </li>
   </ul>
   <p>Uninstalling the game deletes this data.</p>
@@ -110,7 +110,7 @@
   </p>
   <ul>
     <li>your total stars;</li>
-    <li>your in-game nickname (a random preset name such as "LuckyPanda42", or a name you typed).</li>
+    <li>your in-game nickname (a random preset name such as "LuckyPanda42").</li>
   </ul>
   <p>
     Google links this to your Google Play Games player profile. Other players can see your
@@ -121,22 +121,6 @@
     <a href="https://myaccount.google.com" rel="noopener">myaccount.google.com</a>.
   </p>
 
-  <h3>4a. Nicknames you type, and reporting names</h3>
-  <p>
-    Your nickname is shown to everyone in RANKS, so please <strong>do not use your real full name</strong> or anything
-    that identifies you. Nicknames are 3&ndash;16 letters or numbers. These are not allowed: rude, sexual, hateful or
-    bullying names, names about drugs or violence, and names that pretend to be us or Google. The game blocks many
-    such words before a name is saved.
-  </p>
-  <p>
-    In RANKS you can tap another player's row and choose <strong>Report name</strong>. This opens your email app with
-    a message to us containing the reported nickname, its rank, its stars and its Google Play Games player ID. The
-    name is hidden on your phone straight away. We check every report and, if the name breaks these rules, hide it
-    for all players by adding that player ID or name to a public list on this website
-    (<a href="{base}/jelly-slide/blocked.txt">gamedevjug.org/jelly-slide/blocked.txt</a>), which the game downloads each
-    time it starts. A hidden player shows as "Player" in RANKS, and their typed name is reset to a random preset
-    name. We keep report emails only as long as needed to handle them.
-  </p>
 
   <h2>5. Why we process data, and our legal basis</h2>
   <table>
@@ -145,11 +129,10 @@
       <tr><td>Personalised ads (EEA, UK, Switzerland)</td><td>Your consent (Art. 6(1)(a)), which you can withdraw in Settings &rarr; Ad privacy</td></tr>
       <tr><td>Non-personalised ads, ad measurement and fraud prevention</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; funding a free game</td></tr>
       <tr><td>Online RANKS (leaderboard through Google Play Games)</td><td>Performance of the service you use (Art. 6(1)(b)) &mdash; showing you and others the leaderboard; you can play without signing in</td></tr>
-      <tr><td>Handling name reports and hiding names that break the rules (section 4a)</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; keeping RANKS safe for players</td></tr>
       <tr><td>Responding to your privacy or support requests</td><td>Legal obligation (Art. 6(1)(c)) / legitimate interests</td></tr>
     </tbody>
   </table>
-  <p>We do <strong>not sell</strong> your personal data. Jelly Slide has no chat and no in-app purchases.</p>
+  <p>We do <strong>not sell</strong> your personal data. Jelly Slide has no chat, no typed names and no in-app purchases.</p>
 
   <h2>6. International transfers</h2>
   <p>
@@ -164,7 +147,7 @@
     <li><strong>Ad data</strong> &mdash; kept by Google according to its retention policies.</li>
     <li><strong>RANKS stars and nickname</strong> &mdash; kept by Google Play Games while your Play Games
       profile exists, or until you delete it.</li>
-    <li><strong>Emails you send us</strong> (including name reports) &mdash; for as long as needed to answer you, and then deleted.</li>
+    <li><strong>Emails you send us</strong> &mdash; for as long as needed to answer you, and then deleted.</li>
   </ul>
 
   <h2>8. Children</h2>
