@@ -3,13 +3,13 @@
 
   /*
    * ROAD RUSH's own policy (Android, Google Play), modelled on SNAKE RUN's. No accounts and no servers of ours; ads
-   * through Google AdMob (one full-screen ad after every 4 game overs in the endless run and after every 8 level attempts in SEASONS, with Google's consent message) and online
+   * through Google AdMob (one full-screen ad after every 4 game overs in the endless run and after every 8 level attempts in SEASONS, plus an optional rewarded ad to CONTINUE after a crash, with Google's consent message) and online
    * RANKS through one Google Play Games leaderboard. Nicknames: a random preset name, or one the player types
    * (section 4a: word filter, Report name, blocklist at static/road-rush/blocked.txt).
    * The game (Settings -> Privacy) and the Google Play listing link to THIS URL — keep the route /road-rush/privacy/.
    * If the ad rule in the game changes (Ads.EVERY), change section 3 here too.
    */
-  const updated = '13 December 2026';
+  const updated = '17 December 2026';
 </script>
 
 <svelte:head>
@@ -63,7 +63,8 @@
   <h2>3. Advertising (Google AdMob)</h2>
   <p>
     ROAD RUSH is free and shows ads: one full-screen ad after every 4 game overs in the endless run, and after every 8 level attempts (finished or not) in SEASONS &mdash; always between runs, never during one.
-    There are no banner ads and no ads you watch for a reward. Ads are provided by <strong>Google AdMob</strong>
+    After a crash you may also choose to watch an ad to continue that run or level once (CONTINUE): this ad only
+    plays if you tap that button. There are no banner ads. Ads are provided by <strong>Google AdMob</strong>
     (Google LLC / Google Ireland Ltd). To choose, show and measure ads, and to prevent ad fraud, the AdMob software
     in the game collects:
   </p>
