@@ -3,13 +3,13 @@
 
   /*
    * JELLY SLIDE's own policy (Android, Google Play), modelled on Jelly Slide's. No accounts and no servers of ours; ads
-   * through Google AdMob (one full-screen ad after every 5 completed levels, with Google's consent message) and
+   * through Google AdMob (one full-screen ad after every 8 attempts, at most one every 4 minutes, and an optional hint ad, with Google's consent message) and
    * online RANKS (total stars) through one Google Play Games leaderboard. Nicknames: random preset names only, players
    * cannot type their own (owner 2026-12-17), so there is no report flow and no blocklist.
    * The game (Settings -> Privacy) and the Google Play listing link to THIS URL: keep the route /jelly-slide/privacy/.
    * If the ad rule in the game changes (Ads.EVERY), change section 3 here too.
    */
-  const updated = '17 December 2026';
+  const updated = '20 December 2026';
 </script>
 
 <svelte:head>
@@ -51,7 +51,7 @@
   </p>
   <ul>
     <li>which levels you have finished, the stars you earned in each, and your total stars;</li>
-    <li>one counter: how many levels you have finished since the last ad;</li>
+    <li>one counter: how many levels you have finished or restarted since the last ad, and when the last ad was shown;</li>
     <li>whether you have already seen the swipe tip;</li>
     <li>settings (sound, vibration);</li>
     <li>
@@ -63,9 +63,10 @@
 
   <h2>3. Advertising (Google AdMob)</h2>
   <p>
-    Jelly Slide is free and shows ads: one full-screen ad after every 5 completed levels (shown when you leave the
-    level-complete screen), never while you are solving a level.
-    There are no banner ads and no ads you watch for a reward. Ads are provided by <strong>Google AdMob</strong>
+    Jelly Slide is free and shows ads: one full-screen ad after every 8 attempts (a finished level, or a restart after
+    at least one move), never more than one every 4 minutes. It shows when you press a button between attempts, never
+    while you are solving a level. You can also choose to watch an ad for a hint, which shows the best next moves.
+    There are no banner ads. Ads are provided by <strong>Google AdMob</strong>
     (Google LLC / Google Ireland Ltd). To choose, show and measure ads, and to prevent ad fraud, the AdMob software
     in the game collects:
   </p>
