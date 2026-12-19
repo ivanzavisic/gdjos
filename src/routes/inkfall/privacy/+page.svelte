@@ -7,7 +7,7 @@
    * (from v1.0.2) has online RANKS through Google Play Games leaderboards.
    * The Google Play listing links to THIS URL — keep the route /inkfall/privacy/.
    */
-  const updated = '17 December 2026';
+  const updated = '20 December 2026';
 </script>
 
 <svelte:head>
@@ -59,7 +59,7 @@
 
   <h2>3. Advertising (Google AdMob)</h2>
   <p>
-    INKFALL is free and shows ads: an ad break every 10 levels, and optional ads you can choose to watch to
+    INKFALL is free and shows ads: an ad break every 6 levels, and optional ads you can choose to watch to
     get more ink pots or see a hint. Ads are provided by <strong>Google AdMob</strong> (Google LLC / Google Ireland Ltd).
     To choose, show and measure ads, and to prevent ad fraud, the AdMob software in the game collects:
   </p>
