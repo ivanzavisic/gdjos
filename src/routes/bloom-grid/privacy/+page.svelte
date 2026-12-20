@@ -4,7 +4,7 @@
   /*
    * BLOOM GRID's own policy (Android, Google Play), modelled on Bloom Grid's. No accounts and no servers of ours;
    * ads through Google AdMob (a full-screen ad after a finished game, at least 4 minutes after the last ad, never in
-   * the first 5 minutes or after the daily puzzle; an optional rewarded ad to continue; Google's consent message) and online RANKS
+   * the first 5 minutes, after the daily puzzle or after a no to continue; an optional rewarded ad to continue; Google's consent message) and online RANKS
    * (weekly + all-time score, levels done) through Google Play Games leaderboards. Nicknames: random preset words only
    * (no typed names). The game (Settings -> Privacy) and the Google Play listing link to THIS URL: keep the route
    * /bloom-grid/privacy/. If the ad rule in the game changes (AdRule.kt), change section 3 here too.
@@ -65,7 +65,7 @@
   <p>
     Bloom Grid is free and shows ads: a full-screen ad may show when you leave the end screen of a finished game,
     but never sooner than 4 minutes after the last ad, never while you are placing blocks, never in your first 5 minutes
-    of play and never after the daily puzzle. When no block fits or a level runs out of moves, you may choose to watch
+    of play, never after the daily puzzle and never right after you chose not to continue. When no block fits or a level runs out of moves, you may choose to watch
     an ad to continue once; this is optional. The game works offline; ads only show when you are online. There are no banner ads. Ads are provided by <strong>Google AdMob</strong>
     (Google LLC / Google Ireland Ltd). To choose, show and measure ads, and to prevent ad fraud, the AdMob software
     in the game collects:
