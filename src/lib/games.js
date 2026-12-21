@@ -58,6 +58,19 @@ export const androidGames = [
     hue: 200
   },
   {
+    title: 'BOINGWAY',
+    genre: 'Sky kart runner',
+    status: 'Out now',
+    blurb: 'Race a hover kart along a highway above the clouds: bounce across cargo pod roofs for up to x5 points, dodge for near misses and BOOST through everything. Unlock 4 rides and chase the RANKS. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-21. Art: a run, cropped square from the 1080 x 1920 store screenshot 2.
+    href: play('com.boingway.game'),
+    external: true,
+    art: '/boingway-key-art.webp',
+    hue: 210
+  },
+  {
     title: 'MIDNIGHT SNACK',
     genre: 'Sneaky snacking',
     status: 'Out now',
