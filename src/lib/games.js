@@ -32,6 +32,72 @@ const play = (id) => `https://play.google.com/store/apps/details?id=${id}`;
 
 export const androidGames = [
   {
+    title: 'BLOOM GRID',
+    genre: 'Block puzzle',
+    status: 'Out now',
+    blurb: 'Drag flower blocks onto the 8x8 garden and clear full rows while rain clouds roll in. 10,000 levels, a daily puzzle, helpers and endless mode, with Bizz the bee and a garden that grows. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-20. Art: a level, cropped square from the 1080 x 1920 store screenshot 1.
+    href: play('com.bloomgrid.game'),
+    external: true,
+    art: '/bloom-grid-key-art.webp',
+    hue: 100
+  },
+  {
+    title: 'AVALANCHE HOP',
+    genre: 'Endless climber',
+    status: 'Out now',
+    blurb: 'Hop up icy ledges ahead of a rising avalanche: double jump, grab coins, rockets, shields and magnets, and dodge icicles and snowballs. Unlock outfits and chase the best height. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-18. Art: a climb, cropped square from the 1080 x 1920 store screenshot 1.
+    href: play('com.avalanchehop.game'),
+    external: true,
+    art: '/avalanche-hop-key-art.webp',
+    hue: 200
+  },
+  {
+    title: 'MIDNIGHT SNACK',
+    genre: 'Sneaky snacking',
+    status: 'Out now',
+    blurb: 'Hold to munch, let go to freeze! Sneak snacks past sleepy guards across 100 nights in 10 places. For all ages. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-18. Art: a night, cropped square from the 1080 x 1920 store screenshot 1.
+    href: play('com.midnightsnack.game'),
+    external: true,
+    art: '/midnight-snack-key-art.webp',
+    hue: 30
+  },
+  {
+    title: 'BONK ROOM',
+    genre: 'Bank-shot arcade',
+    status: 'Out now',
+    blurb: 'Fling your blob, bounce off a wall and BONK the bots. Quick 40-second rounds across 10 rooms. For all ages. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-18. Art: the main menu, cropped square from the 1080 x 1920 store screenshot 1.
+    href: play('com.bonkroom.game'),
+    external: true,
+    art: '/bonk-room-key-art.webp',
+    hue: 205
+  },
+  {
+    title: 'JELLY SLIDE',
+    genre: 'Sliding puzzle',
+    status: 'Out now',
+    blurb: 'Swipe the jelly, eat every candy and slide to the exit. 500 sweet puzzles. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-17. The Play package is com.jellyslidecandy.game (not com.jellyslide.game). Art: the main
+    // menu, cropped square from the 1080 x 1920 store screenshot 1.
+    href: play('com.jellyslidecandy.game'),
+    external: true,
+    art: '/jelly-slide-key-art.webp',
+    hue: 250
+  },
+  {
     title: 'SCORCHY',
     genre: 'Endless runner',
     status: 'Out now',
