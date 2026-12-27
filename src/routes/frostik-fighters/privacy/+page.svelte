@@ -225,7 +225,7 @@
     of RANKS, out of your friends' lists, removes reports from and about you, and removes your account number and name from stored matches. If a
     part of the server cannot be reached at that moment, it tries again every minute until it is done. This cannot be undone. The game then starts again with a new, empty guest account.
   </p>
-  <p>What can remain after that:</p>
+  <p>The steps are also on our <a href="{base}/frostik-fighters/delete/">account deletion page</a>. What can remain after that:</p>
   <ul>
     <li>matches from the last 7 days, without your name and account number;</li>
     <li>your old account number and trophies in the lists of last opponents of people you played, without your name;</li>
