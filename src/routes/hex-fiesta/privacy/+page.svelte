@@ -7,7 +7,7 @@
    * RANKS through Google Play Games. Nicknames: random preset words only. The game (Settings -> Privacy) and the
    * Google Play listing link to THIS URL: keep the route /hex-fiesta/privacy/. If AdRule.kt changes, change section 3.
    */
-  const updated = '21 December 2026';
+  const updated = '27 December 2026';
 </script>
 
 <svelte:head>
@@ -107,7 +107,7 @@
     signed in, the game sends to Google Play Games:
   </p>
   <ul>
-    <li>your best score of the week and of all time, and how many levels you have finished;</li>
+    <li>the score of each finished Endless game, and how many levels you have finished;</li>
     <li>your in-game nickname (a random preset name such as "LuckyLlama42").</li>
   </ul>
   <p>
