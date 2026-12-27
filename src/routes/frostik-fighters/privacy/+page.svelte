@@ -7,7 +7,7 @@
    * small.js, util.js, wrangler.jsonc), app Ads.kt, Account.kt, Links.kt, Prefs.kt, Keys.kt, Keep.kt.
    * The game (SETTINGS -> PRIVACY) and the Google Play listing link to THIS URL: keep the route /frostik-fighters/privacy/.
    * If one of these changes, change the page too: what the server keeps and how long (section 8), the logs
-   * (`observability` in wrangler.jsonc), the ad rule (Ads.FREE, Ads.GAP), what other players see (section 4).
+   * (`observability` in wrangler.jsonc, `fault` in util.js), where the data lives (`HOME` and `home` in util.js: the EU), the ad rule (Ads.FREE, Ads.GAP), what other players see (section 4).
    */
   const updated = '28 December 2026';
 </script>
@@ -52,13 +52,14 @@
   <table>
     <thead><tr><th>Data</th><th>Why</th></tr></thead>
     <tbody>
-      <tr><td>Account number, fingerprint of the key, when the account was made, when it was last used</td><td>Signing you in; deleting guest accounts nobody uses</td></tr>
+      <tr><td>Account number, fingerprints of the keys of your last 5 phones, when the account was made, when it was last used</td><td>Signing you in; deleting guest accounts nobody uses</td></tr>
       <tr><td>Google Play Games player ID, only if you sign in (section 3)</td><td>Getting your account back on another phone</td></tr>
-      <tr><td>Player name (invented for you, or typed by you), a short tag, the Frostik on your profile, your friend code, whether others may see your stats</td><td>Showing you to other players and friends</td></tr>
+      <tr><td>Player name (invented for you, or typed by you), the Frostik on your profile, your friend code, whether others may see your stats</td><td>Showing you to other players and friends</td></tr>
+      <tr><td>A short sign behind your name (like #K7QM)</td><td>Only you see it, in SETTINGS &rarr; ACCOUNT. It helps to prove that an account is yours if you write to us</td></tr>
       <tr><td>Trophies, coins, the Frostiks you own, rewards used, daily limits</td><td>Your game progress</td></tr>
       <tr><td>Match results: wins, losses, matches left early, winning streaks, duos played, how often you played and won with each Frostik, the team you fielded last, and what the last match paid</td><td>Your profile, fair opponents, paying each match once</td></tr>
       <tr><td>Your last 10 opponents: account number, trophies, match and time; and how often you met somebody on the last day you played</td><td>REMATCH, ADD FRIEND, REPORT NAME, BLOCK; so that two accounts cannot help each other to coins</td></tr>
-      <tr><td>Friends, friend requests, who invited you, and players you blocked (with the name they had then)</td><td>The friends list and blocking</td></tr>
+      <tr><td>Friends, friend requests, who invited you (until your third match), and players you blocked</td><td>The friends list and blocking</td></tr>
       <tr><td>Each match against a person: both account numbers, names, trophies and Frostiks, every move, and the result</td><td>Running the match, coming back after a lost connection, paying it</td></tr>
       <tr><td>Your match against the computer, as your phone reports it</td><td>The server plays it again to check the result; the report itself is not kept</td></tr>
       <tr><td>Confirmation numbers of the last 50 videos you watched for a reward (section 5)</td><td>Counting each video once</td></tr>
@@ -70,10 +71,11 @@
     counters hold no account and no name.
   </p>
   <p>
-    <strong>IP address.</strong> Every connection to our server carries your phone's IP address. Our server holds it for a
-    short time in working memory to limit how many new accounts one address can make, and does not save it with your
-    account. Technical logs of requests at our hosting provider can contain the IP address and the account number; they are kept for
-    at most 7 days (section 8).
+    <strong>IP address.</strong> Every connection to our server carries your phone's IP address. Our server uses it only to
+    limit how many new accounts one address can make. It holds it in working memory for two hours at most and never saves it.
+    We keep no log of requests. When something goes wrong, the server writes an error line without IP address, account number or
+    name; it is kept for at most 7 days. Cloudflare, which runs the server for us, processes the IP address to carry the
+    connection and to ward off attacks.
   </p>
 
   <h2>3. Signing in with Google Play Games</h2>
@@ -188,8 +190,9 @@
   <h2>7. Who processes the data, and where</h2>
   <ul>
     <li>
-      <strong>Cloudflare, Inc.</strong> (USA) runs our game server as our processor. An account or match is normally stored in
-      a Cloudflare data centre near the place where it was first used. That can be outside the European Economic Area.
+      <strong>Cloudflare, Inc.</strong> (USA) runs our game server as our processor. Accounts, matches, RANKS and name reports are
+      stored in Cloudflare data centres in the <strong>European Union</strong>. Your phone connects through the data centre nearest to it,
+      which can be outside the EU, and Cloudflare may record technical numbers of our storage outside the EU for billing and repair.
     </li>
     <li><strong>Google</strong> (Google LLC / Google Ireland Ltd): ads, Play Games and Google Play, as described above.</li>
     <li><strong>GitHub, Inc.</strong> (USA): hosts this website, including the invite pages.</li>
@@ -208,9 +211,10 @@
       <tr><td>Account connected with Google Play Games</td><td>Until you delete it. There is no automatic end, so that you find your Frostiks again after a long break</td></tr>
       <tr><td>A match against a person</td><td>7 days after its end</td></tr>
       <tr><td>Last 10 opponents</td><td>Until newer ones take their place, or you delete your account</td></tr>
-      <tr><td>Blocked players</td><td>Until you unblock them or delete your account</td></tr>
-      <tr><td>Name reports</td><td>They count for 7 days. Reports older than 90 days are removed when the next report of any player comes in; all from or about you are removed when you delete your account</td></tr>
-      <tr><td>Technical logs at Cloudflare, which can contain the IP address</td><td>At most 7 days</td></tr>
+      <tr><td>Blocked players</td><td>Until you unblock them, they delete their account, or you delete yours</td></tr>
+      <tr><td>Name reports</td><td>They count for 7 days and are deleted after 90 days; all from or about you are removed when you delete your account</td></tr>
+      <tr><td>Error lines at Cloudflare, without IP address, account number or name</td><td>At most 7 days</td></tr>
+      <tr><td>IP address, in working memory only</td><td>Two hours at most</td></tr>
       <tr><td>Recovery copies at Cloudflare</td><td>Up to 30 days; they only serve to repair the server after a fault</td></tr>
       <tr><td>Counters without accounts or names</td><td>No limit</td></tr>
       <tr><td>Ad and Play Games data at Google</td><td>According to Google's own rules</td></tr>
@@ -220,7 +224,8 @@
 
   <h2>9. Deleting your account</h2>
   <p>
-    In the game, open <strong>SETTINGS &rarr; ACCOUNT</strong> and hold <strong>DELETE ACCOUNT</strong> for 3 seconds while you are online. The server
+    In the game, open <strong>SETTINGS &rarr; ACCOUNT</strong> and hold <strong>DELETE ACCOUNT</strong> for 3 seconds while you are online. This also works
+    if we have closed your account. The server
     deletes your account at once: name, trophies, coins, Frostiks, profile, friends, blocks and the link to Play Games. It also takes you out
     of RANKS, out of your friends' lists, removes reports from and about you, and removes your account number and name from stored matches. If a
     part of the server cannot be reached at that moment, it tries again every minute until it is done. This cannot be undone. The game then starts again with a new, empty guest account.
@@ -229,18 +234,18 @@
   <ul>
     <li>matches from the last 7 days, without your name and account number;</li>
     <li>your old account number and trophies in the lists of last opponents of people you played, without your name;</li>
-    <li>your old account number, if a player joined through your invitation, in that player's account;</li>
-    <li>your old account number and the name you had then in the list of a player who blocked you;</li>
-    <li>technical logs and recovery copies at Cloudflare, for the times in section 8.</li>
+    <li>your old account number, if a player joined through your invitation, until that player has finished 3 matches;</li>
+    <li>your old account number, without your name, in the list of a player who blocked you, until that player next opens the list;</li>
+    <li>recovery copies at Cloudflare, for the time in section 8.</li>
   </ul>
   <p>
     Your old account number leads to nothing any more. Your Google Play Games profile belongs to Google; you can delete it in the Play Games settings
     on your phone or at <a href="https://myaccount.google.com" rel="noopener">myaccount.google.com</a>.
   </p>
   <p>
-    <strong>Without the game:</strong> if your account was connected with Play Games, you can install the game again, sign in, choose USE THAT ONE and delete it. Or, also if we have closed your account,
-    email <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a> with your player name and friend code; we answer
-    within one month and may ask a question to make sure that the account is yours. A guest account is not linked to anything we could recognise you by, so without the
+    <strong>Without the game:</strong> if your account was connected with Play Games, you can install the game again, sign in, choose USE THAT ONE and delete it, also if we have closed your account. If you cannot do that,
+    email <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a> with your player name, your friend code and the sign behind your
+    name (SETTINGS &rarr; ACCOUNT); without the sign we ask a question that only you can answer. We answer within one month. A guest account is not linked to anything we could recognise you by, so without the
     game on your phone we usually cannot find it; it deletes itself after 12 months without use.
   </p>
 
@@ -275,7 +280,7 @@
   </ul>
   <p>
     You can see your data on your profile, change your name and delete your account in the game. For everything else, email
-    <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a> with your player name and friend code; we respond within one month.
+    <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a> with your player name, friend code and the sign behind your name; we respond within one month.
   </p>
   <p>
     You may complain to a data protection authority. In Croatia this is the Personal Data Protection Agency
