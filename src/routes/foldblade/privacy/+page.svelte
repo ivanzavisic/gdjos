@@ -52,9 +52,10 @@
     <li>the levels you have finished, your stars, best times and secrets found, and your coins;</li>
     <li>the heroes, gear and potions you have, and which hints and planets you have already seen;</li>
     <li>one ad counter: how many levels you have finished since the last full-screen ad;</li>
+    <li>a copy of the last RANKS lists you opened, so that they show at once;</li>
     <li>settings (sound, music, vibration).</li>
   </ul>
-  <p>Uninstalling the game deletes this data from your phone. If backup is switched on in your phone's settings, Android may keep a copy in your own Google account, which we cannot see.</p>
+  <p>RESET in the settings deletes your levels, coins and gear; uninstalling the game deletes all of this data from your phone. If backup is switched on in your phone's settings, Android may keep a copy in your own Google account, which we cannot see.</p>
 
   <h2>3. Advertising (Google AdMob)</h2>
   <p>
