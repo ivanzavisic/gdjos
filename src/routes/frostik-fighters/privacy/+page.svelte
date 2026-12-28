@@ -61,6 +61,7 @@
       <tr><td>Your last 10 opponents: account number, trophies, match and time; and how often you met somebody on the last day you played</td><td>REMATCH, ADD FRIEND, REPORT NAME, BLOCK; so that two accounts cannot help each other to coins</td></tr>
       <tr><td>Friends, friend requests, who invited you (until your third match), and players you blocked</td><td>The friends list and blocking</td></tr>
       <tr><td>Each match against a person: both account numbers, names, trophies and Frostiks, every move, and the result</td><td>Running the match, coming back after a lost connection, paying it</td></tr>
+      <tr><td>A list of the numbers of your matches against people</td><td>Taking your name out of all of them when you delete your account</td></tr>
       <tr><td>Your match against the computer, as your phone reports it</td><td>The server plays it again to check the result; the report itself is not kept</td></tr>
       <tr><td>Confirmation numbers of the last 50 videos you watched for a reward (section 5)</td><td>Counting each video once</td></tr>
       <tr><td>Whether an account was closed for breaking the rules</td><td>Keeping the game fair and safe</td></tr>
@@ -152,7 +153,7 @@
     </tbody>
   </table>
   <p>
-    When you start a reward video, the game gives Google your invented account number and the number of the match. After the video Google sends
+    When you start a reward video, the game gives Google your invented account number and the number of the match, or the word &ldquo;try&rdquo; if the video lets you try a Frostik. After the video Google sends
     both back to our server with a confirmation, so that nobody can fake a reward. We never receive your
     advertising ID. Google processes this data under its own policies:
     <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information
@@ -210,6 +211,7 @@
       <tr><td>Guest account with everything in it</td><td>Until you delete it; deleted automatically after 12 months without use</td></tr>
       <tr><td>Account connected with Google Play Games</td><td>Until you delete it. There is no automatic end, so that you find your Frostiks again after a long break</td></tr>
       <tr><td>A match against a person</td><td>7 days after its end</td></tr>
+      <tr><td>The list of your match numbers</td><td>8 days each; older ones are removed when your next match begins, all of them when you delete your account</td></tr>
       <tr><td>Last 10 opponents</td><td>Until newer ones take their place, or you delete your account</td></tr>
       <tr><td>Blocked players</td><td>Until you unblock them, they delete their account, or you delete yours</td></tr>
       <tr><td>Name reports</td><td>They count for 7 days and are deleted after 90 days; all from or about you are removed when you delete your account</td></tr>
@@ -303,8 +305,8 @@
   <h2>14. Changes to this policy</h2>
   <p>
     We will update this policy when Frostik Fighters changes (for example, when we add a feature). The "last updated"
-    date always shows the current version. If a change materially affects you, we will tell you in the game
-    before it takes effect.
+    date always shows the current version. If a change materially affects you, we will say at the top of
+    this page what is new, before it takes effect.
   </p>
 
   <h2>15. Contact</h2>
