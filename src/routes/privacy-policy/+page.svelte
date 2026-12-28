@@ -37,7 +37,8 @@
     <a href="{base}/snake-run/privacy/">SNAKE RUN Privacy Policy</a>,
     <a href="{base}/frostik-fighters/privacy/">Frostik Fighters Privacy Policy</a>,
     <a href="{base}/foldblade/privacy/">Foldblade Privacy Policy</a>,
-    <a href="{base}/nookaroo/privacy/">Nookaroo Privacy Policy</a>. The policy of every other mobile game is linked on its store page.
+    <a href="{base}/nookaroo/privacy/">Nookaroo Privacy Policy</a>,
+    <a href="{base}/whamster/privacy/">Whamster Privacy Policy</a>. The policy of every other mobile game is linked on its store page.
   </p>
 
   <h2>1. Who we are</h2>

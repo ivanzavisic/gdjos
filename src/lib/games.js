@@ -32,6 +32,19 @@ const play = (id) => `https://play.google.com/store/apps/details?id=${id}`;
 
 export const androidGames = [
   {
+    title: 'WHAMSTER',
+    genre: 'Endless runner',
+    status: 'Out now',
+    blurb: 'A hamster superhero rolls through a comic-book city in his ball and never stops: you draw the road in front of him. Bridge the gaps, draw a roof when a piano falls and escape the robot cat. 26 dangers, 8 places and a new road in every run. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-28. Art: the store icon (A GOLDEN), painted at 1080 by the game's tools/shots/Card.kt.
+    href: play('com.whamster.game'),
+    external: true,
+    art: '/whamster-key-art.webp',
+    hue: 262
+  },
+  {
     title: 'NOOKAROO',
     genre: 'Sorting puzzle',
     status: 'Out now',
