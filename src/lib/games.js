@@ -32,6 +32,19 @@ const play = (id) => `https://play.google.com/store/apps/details?id=${id}`;
 
 export const androidGames = [
   {
+    title: 'FOLDBLADE',
+    genre: 'Sword adventure',
+    status: 'Out now',
+    blurb: 'Run, jump and slash through 300 levels on 30 planets. Chain three hits into a slam, find the secret rooms, beat 30 big bosses and reach the king who folds the world like paper. 3 heroes and a shop full of gear. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-28. Art: the store icon (HACKLE against THE FOLD KING), drawn at 1080 from its SVG.
+    href: play('com.foldblade.game'),
+    external: true,
+    art: '/foldblade-key-art.webp',
+    hue: 265
+  },
+  {
     title: 'FROSTIK FIGHTERS: SPELL WARS',
     genre: '1v1 auto battler',
     status: 'Out now',
