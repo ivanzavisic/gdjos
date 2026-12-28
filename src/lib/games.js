@@ -84,6 +84,45 @@ export const androidGames = [
     hue: 215
   },
   {
+    title: 'HOPTIDE',
+    genre: 'Jet-ski runner',
+    status: 'Out now',
+    blurb: 'Race a jet-ski down a wild tropical river with GULPER, a giant river monster, right behind you: bounce along boat roofs, dive under logs and nets, and breach out of the water. A new river every run, three worlds and online RANKS. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-28. Art: the store icon (option A), 800 x 800.
+    href: play('com.hoptide.game'),
+    external: true,
+    art: '/hoptide-key-art.webp',
+    hue: 30
+  },
+  {
+    title: 'MESSY ROOM',
+    genre: 'Cleaning and decorating',
+    status: 'Out now',
+    blurb: 'Scrub a filthy room, pick the colours, unpack the boxes and put everything where you like it. Then a cute animal moves in and really uses what you placed. 40 rooms, 10 animals, no timer and no way to lose. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-28. Art: the store icon (the picked option), 800 x 800.
+    href: play('com.messyroom.game'),
+    external: true,
+    art: '/messy-room-key-art.webp',
+    hue: 175
+  },
+  {
+    title: 'HEX FIESTA',
+    genre: 'Hex block puzzle',
+    status: 'Out now',
+    blurb: 'Drop hex blocks onto a six-sided board, clear lines in three directions and fill the piñata to start FIESTA TIME with double points. Tap to rotate, hold and undo. 3,000 levels, a daily puzzle and an endless mode. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-28. Art: the store icon (option F), 800 x 800.
+    href: play('com.hexfiesta.game'),
+    external: true,
+    art: '/hex-fiesta-key-art.webp',
+    hue: 325
+  },
+  {
     title: 'BLOOM GRID',
     genre: 'Block puzzle',
     status: 'Out now',
