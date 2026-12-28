@@ -32,6 +32,19 @@ const play = (id) => `https://play.google.com/store/apps/details?id=${id}`;
 
 export const androidGames = [
   {
+    title: 'NOOKAROO',
+    genre: 'Sorting puzzle',
+    status: 'Out now',
+    blurb: 'Help Roo the kangaroo run a night-market stall: put three of a kind together and they are sold. Keep one good in the pouch, serve the customers in order and decorate your own market. 5000 levels, a daily level, no timer. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-28. Art: the store icon (Roo with toffee apples), drawn at 1080 from its layers.
+    href: play('com.nookaroo.game'),
+    external: true,
+    art: '/nookaroo-key-art.webp',
+    hue: 330
+  },
+  {
     title: 'FOLDBLADE',
     genre: 'Sword adventure',
     status: 'Out now',
