@@ -1,5 +1,5 @@
-/** The day the game is live on Google Play: true. Until then the invite pages say "Coming soon" and link nowhere. */
-export const LIVE = false;
+/** Live on Google Play since 2026-12-28. false: the invite pages say "Coming soon" and link nowhere. */
+export const LIVE = true;
 
 export const STORE = 'https://play.google.com/store/apps/details?id=com.frostikfighters.game';
 

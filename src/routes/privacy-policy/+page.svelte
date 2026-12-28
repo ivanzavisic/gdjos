@@ -32,9 +32,10 @@
     internet connection.
   </p>
   <p>
-    <strong>Mobile games have their own policy</strong>, because they work differently (no accounts, ads by
-    Google AdMob): <a href="{base}/inkfall/privacy/">INKFALL Privacy Policy</a>,
-    <a href="{base}/snake-run/privacy/">SNAKE RUN Privacy Policy</a>.
+    <strong>Mobile games have their own policy</strong>, because they work differently (ads by Google
+    AdMob, and most of them have no accounts): <a href="{base}/inkfall/privacy/">INKFALL Privacy Policy</a>,
+    <a href="{base}/snake-run/privacy/">SNAKE RUN Privacy Policy</a>,
+    <a href="{base}/frostik-fighters/privacy/">Frostik Fighters Privacy Policy</a>. The policy of every other mobile game is linked on its store page.
   </p>
 
   <h2>1. Who we are</h2>

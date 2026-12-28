@@ -32,6 +32,19 @@ const play = (id) => `https://play.google.com/store/apps/details?id=${id}`;
 
 export const androidGames = [
   {
+    title: 'FROSTIK FIGHTERS: SPELL WARS',
+    genre: '1v1 auto battler',
+    status: 'Out now',
+    blurb: 'Pick 5 of 300 cube-headed Frostiks, place them in the arena and fire their spells at the right moment. Out of spells? REFILL one. First to 3 rounds wins, online against real players or against a bot. Free on Google Play.',
+    platform: 'android',
+    store: 'Android · Google Play',
+    // Live 2026-12-28. Art: the parts of the store's feature graphic (Hogrumm and the logo), laid out as a square.
+    href: play('com.frostikfighters.game'),
+    external: true,
+    art: '/frostik-fighters-key-art.webp',
+    hue: 215
+  },
+  {
     title: 'BLOOM GRID',
     genre: 'Block puzzle',
     status: 'Out now',
