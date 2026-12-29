@@ -9,7 +9,7 @@
    * The game (Settings -> Privacy) and the Google Play listing link to THIS URL — keep the route /road-rush/privacy/.
    * If the ad rule in the game changes (Ads.EVERY), change section 3 here too.
    */
-  const updated = '17 December 2026';
+  const updated = '29 December 2026';
 </script>
 
 <svelte:head>
@@ -51,6 +51,7 @@
   <ul>
     <li>your best score;</li>
     <li>your SEASONS progress: the highest level you finished and the stars you earned on each level;</li>
+    <li>a recording of how your car drove in your best attempt on each level, shown to you as a “ghost” when you play that level again;</li>
     <li>counters: how many runs you have finished, and how many runs and level attempts since the last ad;</li>
     <li>settings (sound, vibration, the look you chose);</li>
     <li>
