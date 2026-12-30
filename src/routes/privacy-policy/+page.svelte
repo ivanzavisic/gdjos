@@ -41,7 +41,8 @@
     <a href="{base}/whamster/privacy/">Whamster Privacy Policy</a>,
     <a href="{base}/hex-fiesta/privacy/">Hex Fiesta Privacy Policy</a>,
     <a href="{base}/hoptide/privacy/">Hoptide Privacy Policy</a>,
-    <a href="{base}/messy-room/privacy/">Messy Room Privacy Policy</a>. The policy of every other mobile game is linked on its store page.
+    <a href="{base}/messy-room/privacy/">Messy Room Privacy Policy</a>,
+    <a href="{base}/sloshloop/privacy/">Sloshloop Privacy Policy</a> (a game for children). The policy of every other mobile game is linked on its store page.
   </p>
 
   <h2>1. Who we are</h2>

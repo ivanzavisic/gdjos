@@ -1,0 +1,193 @@
+<script>
+  import { base } from '$app/paths';
+
+  /*
+   * SLOSHLOOP's own policy (Android, Google Play). For children under 13 only (Google Play Families Policy):
+   * every player is treated as a child, there is no age question and no consent message.
+   * The Google Play listing and the game link to THIS URL — keep the route /sloshloop/privacy/.
+   */
+  const updated = '30 December 2026';
+</script>
+
+<svelte:head>
+  <title>SLOSHLOOP Privacy Policy | GameDevJug</title>
+  <meta
+    name="description"
+    content="What data SLOSHLOOP, the water toy game for children by GameDevJug, collects, why, who it is shared with, and your rights as a parent."
+  />
+</svelte:head>
+
+<article class="policy">
+  <p class="crumb"><a href="{base}/">&larr; GameDevJug</a></p>
+
+  <h1>SLOSHLOOP Privacy Policy</h1>
+  <p class="meta">Last updated: {updated}</p>
+
+  <p class="lead">
+    This policy covers <strong>SLOSHLOOP</strong>, our water toy game for Android phones, made for <strong>children under 13</strong>. In short: progress stays <strong>on the phone</strong>, ads are <strong>made for children and never personalised</strong>, the game does not use the <strong>advertising ID</strong>, and there are <strong>no accounts, no names, no chat and no purchases</strong>.
+  </p>
+
+  <h2>1. Who we are</h2>
+  <p>
+    <strong>JASPERO d.o.o.</strong> ("we", "us") &mdash; a limited liability company registered in Croatia,
+    OIB 38473301731, Drniška ulica 9, Osijek, Croatia &mdash; is the <em>data controller</em> for SLOSHLOOP.
+    <strong>GameDevJug</strong> is the studio brand SLOSHLOOP is made under. SLOSHLOOP may appear on Google Play
+    under the developer account of our publishing partner; we remain responsible for the data described here.
+  </p>
+  <p>Contact for parents and for privacy questions: <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a></p>
+
+  <h2>2. Every player is treated as a child</h2>
+  <p>
+    SLOSHLOOP is made for children, so we treat <strong>every player as a child</strong>. The game does not ask for an age, a
+    name, an e-mail address or anything else. There are no accounts, no sign-in, no leaderboards, no chat, no sharing and
+    no in-app purchases. Nothing a child does in the game is shown to other people. The only link that leaves the
+    game by our own buttons is the one to this policy, and it first asks a question meant for a grown-up.
+  </p>
+
+  <h2>3. Data that stays on the phone</h2>
+  <p>The game saves the following in its private storage. It is never sent to us &mdash; we run no servers for SLOSHLOOP and cannot see it:</p>
+  <ul>
+    <li>stars and the fewest pushes for each toy;</li>
+    <li>the switches for sound, music and vibration;</li>
+    <li>a counter that keeps ads rare, and whether a help from a watched video is still waiting to be used.</li>
+  </ul>
+  <p>
+    Uninstalling the game deletes this data from the phone. If the phone's own backup is switched on, Google copies the game's save to the
+    backup of the Google Account used on the phone, so that progress is not lost with a new phone. We have no access to that backup.
+  </p>
+
+  <h2>4. Advertising (Google AdMob)</h2>
+  <p>
+    SLOSHLOOP is free and shows a few ads: now and then one between two toys, and one that a child can <strong>choose</strong> to watch for
+    help with a toy. If no ad is available, the help is given anyway. No ad is shown while a toy is being played or when the game starts, and the ads software is
+    started only after <strong>three toys have been finished</strong>. Ads are provided by <strong>Google AdMob</strong> (Google LLC / Google Ireland Ltd).
+  </p>
+  <p>For every player and every ad request:</p>
+  <ul>
+    <li>the request is marked as <strong>child-directed</strong>: no personalised ads, no remarketing, no profile;</li>
+    <li>only ads rated for general audiences (<strong>G</strong>) are allowed;</li>
+    <li>the game has no permission to read the <strong>advertising ID</strong>, so it is never used.</li>
+  </ul>
+  <p>To show and measure these ads and to prevent ad fraud, the AdMob software collects and sends to Google:</p>
+  <table>
+    <thead><tr><th>Data</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>IP address (used to estimate approximate location, e.g. country)</td><td>Ads that fit the region, fraud prevention</td></tr>
+      <tr><td>Device and app information (model, OS version, language, app version)</td><td>Ads that work on the device</td></tr>
+      <tr><td>App set ID (an ID that is the same only for apps of one developer on one phone; it is not the advertising ID)</td><td>Limiting how often an ad is shown, measurement, fraud prevention</td></tr>
+      <tr><td>Ad interactions (ads shown, taps, whether the help video was watched to the end)</td><td>Measurement, giving the help, fraud prevention</td></tr>
+      <tr><td>Crash and speed data of the ads software</td><td>Keeping ads working</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Google processes this data under its own policies:
+    <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information
+    from apps that use its services</a> and the
+    <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. We never receive
+    IP addresses or device IDs ourselves &mdash; we only see totals (for example, how many ads were shown).
+  </p>
+
+  <h2>5. Why data is processed, and the legal basis</h2>
+  <table>
+    <thead><tr><th>Purpose</th><th>Legal basis (GDPR Art. 6)</th></tr></thead>
+    <tbody>
+      <tr><td>Showing ads that are not personalised, limiting how often they appear, measurement and fraud prevention</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; funding a free game, with the limits for children in section 4</td></tr>
+      <tr><td>Answering privacy or support requests</td><td>Legal obligation (Art. 6(1)(c)) / legitimate interests</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Under the US Children's Online Privacy Protection Rule (COPPA), the IDs named in section 4 are used only to <strong>support the internal operations</strong> of
+    the game (16 CFR 312.5(c)(7)): contextual ads, limiting how often an ad appears, measurement and security. They are not used to contact a child
+    or to build a profile; the child-directed marking on every request makes sure of that. We do <strong>not sell</strong> personal data.
+  </p>
+
+  <h2>6. For parents</h2>
+  <p>
+    You can write to us at any time at <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a>: to ask what data there is about your child, to ask us
+    to help delete it, or to object to its use. Uninstalling the game removes everything stored on the phone and ends all
+    collection. The game can also be played completely without an internet connection; then no ads are shown and nothing is sent.
+  </p>
+
+  <h2>7. International transfers</h2>
+  <p>
+    Google may process ad data outside the European Economic Area, including in the United States.
+    Such transfers are covered by Google's safeguards under GDPR Chapter V (the EU&ndash;US Data Privacy Framework and
+    the European Commission's Standard Contractual Clauses).
+  </p>
+
+  <h2>8. How long data is kept</h2>
+  <ul>
+    <li><strong>Game data on the phone</strong> &mdash; until the game is uninstalled.</li>
+    <li><strong>Ad data</strong> &mdash; kept by Google as described in <a href="https://policies.google.com/technologies/retention" rel="noopener">How Google retains data</a>.</li>
+    <li><strong>Emails you send us</strong> &mdash; for as long as needed to answer you, then deleted.</li>
+  </ul>
+
+  <h2>9. Your rights</h2>
+  <p>
+    If you are in the EEA or UK, you and your child have the right to access, correct or delete personal data, to restrict or
+    object to processing, and to data portability. Because SLOSHLOOP has no accounts and we hold no data that identifies a player,
+    most requests are handled on the phone (uninstall) or with Google. You can always email <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a>; we respond within one month. You may complain to
+    a data protection authority: in Croatia AZOP (<a href="https://azop.hr" rel="noopener">azop.hr</a>), or the
+    authority where you live. We will not discriminate against anyone for exercising these rights (California and other US states).
+  </p>
+
+  <h2>10. Security</h2>
+  <p>Game data stays in the app's private storage. Data sent by the ads software travels over encrypted connections (HTTPS/TLS).</p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>
+    We update this policy when SLOSHLOOP changes. The "last updated" date always shows the current version. If we ever wanted to
+    collect more data from children, we would change this policy and ask parents first where the law requires it.
+  </p>
+
+  <h2>12. Contact</h2>
+  <p>Questions about this policy or your child's data: <a href="mailto:gamedevjug@gmail.com">gamedevjug@gmail.com</a></p>
+  <p class="addr">
+    JASPERO d.o.o.<br />
+    Drniška ulica 9<br />
+    Osijek, Croatia<br />
+    OIB 38473301731
+  </p>
+</article>
+
+<style>
+  .policy {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+    width: 100%;
+    font-size: 1rem;
+  }
+  .crumb { margin: 0 0 2rem; font-size: .86rem; }
+  .crumb a { color: var(--accent); text-decoration: none; }
+  .crumb a:hover { text-decoration: underline; }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.2rem); letter-spacing: -.025em; margin: 0 0 .4rem; font-weight: 800; }
+  .meta { color: var(--muted); font-size: .88rem; margin: 0 0 1.75rem; }
+  .lead { font-size: 1.05rem; color: #c8d0da; margin: 0 0 2.5rem; }
+  h2 {
+    font-size: 1.2rem;
+    margin: 2.75rem 0 .7rem;
+    letter-spacing: -.015em;
+    font-weight: 700;
+    padding-bottom: .45rem;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 1rem; margin: 1.9rem 0 .5rem; font-weight: 700; }
+  p { color: #bcc5d0; margin: 0 0 1rem; }
+  strong { color: var(--text); }
+  em { color: var(--muted); }
+  ul { padding-left: 1.35rem; margin: 0 0 1rem; color: #bcc5d0; }
+  li { margin: .4rem 0; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.5rem; font-size: .9rem; display: block; overflow-x: auto; }
+  th, td { border: 1px solid var(--line); padding: .6rem .75rem; text-align: left; vertical-align: top; color: #bcc5d0; }
+  th { background: var(--bg-card); color: var(--text); font-weight: 600; }
+  .addr {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: .9rem 1.1rem;
+    font-size: .9rem;
+    line-height: 1.7;
+  }
+</style>
